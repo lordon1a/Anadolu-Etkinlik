@@ -1,6 +1,6 @@
 {
   "source": "https://www.anadolu.edu.tr/etkinlikler",
-  "updatedAt": "2026-11-29T13:29:46.637Z",
+  "updatedAt": "2026-11-29T21:48:50.368Z",
   "timezone": "Europe/Istanbul",
   "events": [
     {
@@ -26,18 +26,6 @@
       "category": "Sergiler",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6af41909d021f.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/18-uluslararasi-anadolu-kaligrafi-tipografi-festivali-yunus-emre-sergisi-1792483401"
-    },
-    {
-      "id": "kisisel-gelisim-zirvesi-1781681697",
-      "title": "\"Kişisel Gelişim Zirvesi\"",
-      "startAt": "2026-11-28T08:30:00+03:00",
-      "endAt": "2026-11-29T19:30:00+03:00",
-      "place": "Öğrenci Merkezi Yunus Emre Salonu ve Fuaye Alanı",
-      "venueId": "ogrenci-merkezi",
-      "organiser": "Kariyer Kulübü",
-      "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afe8e136b3d3.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/kisisel-gelisim-zirvesi-1781681697"
     },
     {
       "id": "marketing-anadolu-kulup-tanitim-standi-1792755781",
