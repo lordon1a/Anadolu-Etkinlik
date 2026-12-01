@@ -1,6 +1,6 @@
 {
   "source": "https://www.anadolu.edu.tr/etkinlikler",
-  "updatedAt": "2026-11-30T15:38:01.470Z",
+  "updatedAt": "2026-12-01T06:58:38.495Z",
   "timezone": "Europe/Istanbul",
   "events": [
     {
@@ -38,18 +38,6 @@
       "category": "Tanıtım Aktiviteleri",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afe9ee559f29.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/marketing-anadolu-kulup-tanitim-standi-1792755781"
-    },
-    {
-      "id": "yayli-calgilar-ana-sanat-dali-ilkogretim-lise-konseri-1792482637",
-      "title": "\"Yaylı Çalgılar Ana Sanat Dalı İlköğretim-Lise Konseri\"",
-      "startAt": "2026-11-30T18:00:00+03:00",
-      "endAt": "2026-11-30T19:30:00+03:00",
-      "place": "Koral Çalgan Salonu",
-      "venueId": "salon-2003",
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0817bb293ba.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/yayli-calgilar-ana-sanat-dali-ilkogretim-lise-konseri-1792482637"
     },
     {
       "id": "kan-bagis-organizaysonu-1795784789",
