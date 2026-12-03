@@ -1,6 +1,6 @@
 {
   "source": "https://www.anadolu.edu.tr/etkinlikler",
-  "updatedAt": "2026-12-02T05:53:01.106Z",
+  "updatedAt": "2026-12-03T07:41:03.987Z",
   "timezone": "Europe/Istanbul",
   "events": [
     {
@@ -38,42 +38,6 @@
       "category": "Tanıtım Aktiviteleri",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afe9ee559f29.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/marketing-anadolu-kulup-tanitim-standi-1792755781"
-    },
-    {
-      "id": "zirve-alisilmisin-disinda-1788958407",
-      "title": "Zirve \"Alışılmışın Dışında\"",
-      "startAt": "2026-12-02T10:00:00+03:00",
-      "endAt": "2026-12-02T16:00:00+03:00",
-      "place": "Öğrenci Merkezi Yunus Emre Salonu ve Fuaye Alanı",
-      "venueId": "ogrenci-merkezi",
-      "organiser": "Maliye Kulübü",
-      "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee4c30a323.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/zirve-alisilmisin-disinda-1788958407"
-    },
-    {
-      "id": "kalite-ve-kurumsal-gelisim-koordinatorlugu-toplantisi-1794565513",
-      "title": "\"Kalite ve Kurumsal Gelişim Koordinatörlüğü Toplantısı\"",
-      "startAt": "2026-12-02T13:00:00+03:00",
-      "endAt": "2026-12-02T14:00:00+03:00",
-      "place": "Öğrenci Merkezi Nasrettin Hoca Salonu",
-      "venueId": "ogrenci-merkezi",
-      "organiser": "Kalite ve Kurumsal Gelişim Koordinatörlüğü",
-      "category": "Toplantılar",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee4e450e26.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/kalite-ve-kurumsal-gelisim-koordinatorlugu-toplantisi-1794565513"
-    },
-    {
-      "id": "konvansiyonlar-ve-sapmalar-muzikte-anlam-cabasi-1796134683",
-      "title": "\"Konvansiyonlar ve Sapmalar: Müzikte Anlam Çabası\"",
-      "startAt": "2026-12-02T17:00:00+03:00",
-      "endAt": "2026-12-02T19:00:00+03:00",
-      "place": "MA-K1-33 Nolu Oda",
-      "venueId": null,
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0ed6be397eb.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/konvansiyonlar-ve-sapmalar-muzikte-anlam-cabasi-1796134683"
     },
     {
       "id": "afad-egitimi-1796026372",
@@ -252,7 +216,7 @@
       "venueId": "salon-2003",
       "organiser": "Devlet Konservatuvarı",
       "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0027c0ca97a.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc52ee2bc0.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/ruba-pekdemir-peker-resitali-1795163890"
     },
     {
@@ -288,7 +252,7 @@
       "venueId": "salon-2003",
       "organiser": "Devlet Konservatuvarı",
       "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b004a7a6ecfb.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc4d262b9f.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/ozge-guncan-piyano-sinif-konseri-1795163773"
     },
     {
@@ -300,7 +264,7 @@
       "venueId": "kyk-bankamatikler",
       "organiser": "Sosyal Medya Kulübü",
       "category": "Tanıtım Aktiviteleri",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b096f2f24a49.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc322c2fc6.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/tanitim-standi-1795780428"
     },
     {
@@ -324,7 +288,7 @@
       "venueId": "ogrenci-merkezi",
       "organiser": "Denetim Kulübü",
       "category": "Konferanslar",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0d3022e3d81.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc308f3a91.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/fundamentals-of-audit26-1796026447"
     },
     {
@@ -384,7 +348,7 @@
       "venueId": null,
       "organiser": "Edebiyat Fakültesi",
       "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0d23bd7d066.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc2cc41ddb.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/dijital-kulturde-romantik-birliktelik-pratiklerin-degisimi-1796023252"
     },
     {
@@ -420,7 +384,7 @@
       "venueId": "emyo",
       "organiser": "EMYO",
       "category": "Paneller",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0d2f6e61377.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc29749d3d.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/vergi-vergi-bilinci-servetlerin-vergilendirmesi-ve-mali-musavirlik-meslegi-1796026268"
     },
     {
@@ -936,7 +900,7 @@
       "venueId": "ogrenci-merkezi",
       "organiser": "Sanal Akademi Kulübü",
       "category": "Konferanslar",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b096eeb05212.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc224e3028.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/3g-world-1795780377"
     },
     {
