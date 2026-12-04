@@ -1,6 +1,6 @@
 {
   "source": "https://www.anadolu.edu.tr/etkinlikler",
-  "updatedAt": "2026-12-04T06:51:56.889Z",
+  "updatedAt": "2026-12-04T17:05:35.984Z",
   "timezone": "Europe/Istanbul",
   "events": [
     {
@@ -28,30 +28,6 @@
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/18-uluslararasi-anadolu-kaligrafi-tipografi-festivali-yunus-emre-sergisi-1792483401"
     },
     {
-      "id": "marketing-anadolu-kulup-tanitim-standi-1792755781",
-      "title": "\"Marketing Anadolu Kulüp Tanıtım Standı\"",
-      "startAt": "2026-11-30T08:30:00+03:00",
-      "endAt": "2026-12-04T17:30:00+03:00",
-      "place": "Sinema Anadolu önü, KYK ve Bankamatikler önü",
-      "venueId": "kyk-bankamatikler",
-      "organiser": "Marketing Anadolu Kulübü",
-      "category": "Tanıtım Aktiviteleri",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afe9ee559f29.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/marketing-anadolu-kulup-tanitim-standi-1792755781"
-    },
-    {
-      "id": "staj-hikayem-1794210963",
-      "title": "\"Staj Hikayem\"",
-      "startAt": "2026-12-04T09:00:00+03:00",
-      "endAt": "2026-12-04T14:00:00+03:00",
-      "place": "Şener Şen Salonu",
-      "venueId": null,
-      "organiser": "Engelliler Entegre Yüksekokulu",
-      "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee5e0345f1.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/staj-hikayem-1794210963"
-    },
-    {
       "id": "yapay-zeka-ve-insanligin-gelecegi-2-1795785604",
       "title": "\"Yapay Zeka ve İnsanlığın Geleceği 2\"",
       "startAt": "2026-12-04T09:00:00+03:00",
@@ -62,66 +38,6 @@
       "category": "Eğitim",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0982598ebb9.jpeg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/yapay-zeka-ve-insanligin-gelecegi-2-1795785604"
-    },
-    {
-      "id": "yunusun-izinde-yurumek-yunus-emre-divaninin-tenkitli-basimi-nasil-yapildi-1794897086",
-      "title": "\"YUNUS'UN İZİNDE YÜRÜMEK: Yunus Emre Divanı'nın Tenkitli Basımı Nasıl Yapıldı\"",
-      "startAt": "2026-12-04T10:30:00+03:00",
-      "endAt": "2026-12-04T12:00:00+03:00",
-      "place": "Prof. Dr. Taciser Tüfekçi Sivas Konferans Salonu",
-      "venueId": null,
-      "organiser": "Edebiyat Fakültesi",
-      "category": "Konferanslar",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b04368c34144.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/yunusun-izinde-yurumek-yunus-emre-divaninin-tenkitli-basimi-nasil-yapildi-1794897086"
-    },
-    {
-      "id": "tiyatrolar-ve-stadionlar-yarismalar-gosteriler-ve-festivaller-1791188032",
-      "title": "\"Tiyatrolar ve Stadionlar: Yarışmalar, Gösteriler ve Festivaller\"",
-      "startAt": "2026-12-04T14:00:00+03:00",
-      "endAt": "2026-12-04T16:00:00+03:00",
-      "place": "Prof. Dr. Taciser Tüfekçi SİVAS Konferans Salonu",
-      "venueId": null,
-      "organiser": "Edebiyat Fakültesi",
-      "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee5c57aa28.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/tiyatrolar-ve-stadionlar-yarismalar-gosteriler-ve-festivaller-1791188032"
-    },
-    {
-      "id": "abnin-gelecegi-ve-turkiye-1795529431",
-      "title": "\"AB'nin Geleceği ve Türkiye\"",
-      "startAt": "2026-12-04T14:00:00+03:00",
-      "endAt": "2026-12-04T16:00:00+03:00",
-      "place": "Özdilek Sanat Merkezi",
-      "venueId": null,
-      "organiser": "İletişim Bilimleri Fakültesi",
-      "category": "Konferanslar",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b059a514af71.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/abnin-gelecegi-ve-turkiye-1795529431"
-    },
-    {
-      "id": "emre-hopa-fagot-ve-oda-muzigi-konseri-1795163857",
-      "title": "Emre Hopa ''Fagot ve Oda Müziği Konseri''",
-      "startAt": "2026-12-04T18:00:00+03:00",
-      "endAt": "2026-12-04T19:00:00+03:00",
-      "place": "Koral Çalgan Salonu",
-      "venueId": "salon-2003",
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0027772e0e6.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/emre-hopa-fagot-ve-oda-muzigi-konseri-1795163857"
-    },
-    {
-      "id": "fagot-ve-oda-muzigi-konseri-1796135080",
-      "title": "\"Fagot ve Oda Müziği Konseri\"",
-      "startAt": "2026-12-04T18:00:00+03:00",
-      "endAt": "2026-12-04T19:00:00+03:00",
-      "place": "Koral Çalgan Salonu",
-      "venueId": "salon-2003",
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0ed82b9fd92.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/fagot-ve-oda-muzigi-konseri-1796135080"
     },
     {
       "id": "sifirin-altinda-marketing26-1782904064",
@@ -172,6 +88,18 @@
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/ruba-pekdemir-peker-sinif-konseri-1795163810"
     },
     {
+      "id": "emk-ve-emos-tanitimkultur-gezisi-tanitim-standi-1796379857",
+      "title": "\"EMK ve EMÖS Tanıtım/Kültür Gezisi Tanıtım Standı\"",
+      "startAt": "2026-12-06T09:00:00+03:00",
+      "endAt": "2026-12-08T17:00:00+03:00",
+      "place": "KYK ve Bankamatikler önü",
+      "venueId": "kyk-bankamatikler",
+      "organiser": "Endüstri Mühendisliği Kulübü",
+      "category": "Tanıtım Aktiviteleri",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b129496ba5c7.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/emk-ve-emos-tanitimkultur-gezisi-tanitim-standi-1796379857"
+    },
+    {
       "id": "ozge-guncan-piyano-sinif-konseri-1795163773",
       "title": "Özge Güncan ''Piyano Sınıf Konseri''",
       "startAt": "2026-12-06T19:00:00+03:00",
@@ -194,6 +122,18 @@
       "category": "Tanıtım Aktiviteleri",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc322c2fc6.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/tanitim-standi-1795780428"
+    },
+    {
+      "id": "tezhip-atolyesi-1796382908",
+      "title": "\"Tezhip Atölyesi\"",
+      "startAt": "2026-12-07T10:00:00+03:00",
+      "endAt": "2026-12-07T13:00:00+03:00",
+      "place": "Çağdaş Sanatlar Müzesi",
+      "venueId": "cagdas-muze",
+      "organiser": "Güzel Sanatlar Fakültesi",
+      "category": "Eğitim",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12baeb95337.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/tezhip-atolyesi-1796382908"
     },
     {
       "id": "goknil-ozkok-sezener-ve-evren-buyukburc-erol-viola-ve-piyano-resitali-1795163726",
@@ -240,8 +180,20 @@
       "venueId": "salon-2003",
       "organiser": "Devlet Konservatuvarı",
       "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b004a45e1c24.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12b9a18829d.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/irem-celikten-hepguler-piyano-resitali-1795163609"
+    },
+    {
+      "id": "emyo-iyilikte-bulusma-gunleri-4-1796382803",
+      "title": "\"EMYO İyilikte Buluşma Günleri 4\"",
+      "startAt": "2026-12-09T11:00:00+03:00",
+      "endAt": "2026-12-09T16:00:00+03:00",
+      "place": "EMYO Fuaye Alanı",
+      "venueId": "ogrenci-merkezi",
+      "organiser": "EMYO",
+      "category": "Kampanyalar",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12baa58500b.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/emyo-iyilikte-bulusma-gunleri-4-1796382803"
     },
     {
       "id": "akademik-metin-yazimi-ve-cevirisinde-yapay-zeka-kullanimi-demokratiklesme-mi-1795767916",
@@ -288,7 +240,7 @@
       "venueId": "salon-2003",
       "organiser": "Devlet Konservatuvarı",
       "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b004a0cadab9.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12b9cfda658.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/seniz-serter-ogrenci-konseri-1795163555"
     },
     {
@@ -364,6 +316,18 @@
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/burcin-barut-dikicigiller-flut-sinif-konseri-1795163423"
     },
     {
+      "id": "devlet-konservatuvari-40-yil-donumu-kutlama-programi-1796382560",
+      "title": "\"Devlet Konservatuvarı 40. Yıl Dönümü Kutlama Programı\"",
+      "startAt": "2026-12-11T19:00:00+03:00",
+      "endAt": "2026-12-11T21:30:00+03:00",
+      "place": "Öğrenci Merkezi Fuaye Alanı",
+      "venueId": "ogrenci-merkezi",
+      "organiser": "Devlet Konservatuvarı",
+      "category": "Toplantılar",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12ba8db40a9.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/devlet-konservatuvari-40-yil-donumu-kutlama-programi-1796382560"
+    },
+    {
       "id": "genclik-senfoni-orkestrasi-konseri-1785392431",
       "title": "\"Gençlik Senfoni Orkestrası Konseri\"",
       "startAt": "2026-12-11T20:00:00+03:00",
@@ -398,6 +362,18 @@
       "category": "Geziler ve Turlar",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee72bb6056.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/karakaya-egitim-kampi-1794899505"
+    },
+    {
+      "id": "evlilik-oncesi-egitim-ve-aile-egitim-programi-1796382380",
+      "title": "\"Evlilik Öncesi Eğitim ve Aile Eğitim Programı\"",
+      "startAt": "2026-12-14T11:00:00+03:00",
+      "endAt": "2026-12-14T13:00:00+03:00",
+      "place": "Şener Şen Kültür Salonu",
+      "venueId": "ogrenci-merkezi",
+      "organiser": "Kadın ve Aile Çalışmaları Uygulama ve Araştırma Merkezi Müdü",
+      "category": "Seminerler",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12ba53c4ce7.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/evlilik-oncesi-egitim-ve-aile-egitim-programi-1796382380"
     },
     {
       "id": "sabriye-ozkan-fagot-ve-oda-muzigi-sinif-konseri-1795163251",
@@ -604,18 +580,6 @@
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/sira-gecesi-1794565117"
     },
     {
-      "id": "gastovision-1781008299",
-      "title": "\"GastoVision\"",
-      "startAt": "2026-12-19T09:00:00+03:00",
-      "endAt": "2026-12-20T17:00:00+03:00",
-      "place": "Öğrenci Merkezi Yunus Emre Salonu ve Fuaye Alanı",
-      "venueId": "ogrenci-merkezi",
-      "organiser": "Gastronomi Kulübü",
-      "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b00040e0f228.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/gastovision-1781008299"
-    },
-    {
       "id": "efe-cankal-berkin-bayrak-keman-resitali-1795163091",
       "title": "\"Efe Çankal-Berkin Bayrak Keman Resitali\"",
       "startAt": "2026-12-19T17:00:00+03:00",
@@ -746,6 +710,18 @@
       "category": "Konser ve Dinletiler",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0046b5d0325.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/bestecilik-ve-orkestra-sefligi-ana-sanat-dali-bestecilik-programi-konseri-1795160028"
+    },
+    {
+      "id": "istanbulda-kuslarla-cokturlu-karsilasmalar-avcilar-kafesciler-ve-gozlemciler-1796383610",
+      "title": "\"İstanbul'da Kuşlarla Çoktürlü Karşılaşmalar: Avcılar, Kafesçiler ve Gözlemciler\"",
+      "startAt": "2026-12-23T19:30:00+03:00",
+      "endAt": "2026-12-23T22:00:00+03:00",
+      "place": "Çevrimiçi",
+      "venueId": null,
+      "organiser": "Edebiyat Fakültesi",
+      "category": "Seminerler",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12ba3be9f0a.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/istanbulda-kuslarla-cokturlu-karsilasmalar-avcilar-kafesciler-ve-gozlemciler-1796383610"
     },
     {
       "id": "dil-ve-konusma-terapisinde-kariyer-ozel-egitim-ve-rehabiklitasyon-merkezinde-1793609225",
@@ -1058,6 +1034,18 @@
       "category": "Konser ve Dinletiler",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0535099b04c.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/turk-halk-muzigi-personel-korosu-1793961899"
+    },
+    {
+      "id": "turk-halk-muzigi-personel-korosu-1796383227",
+      "title": "\"Türk Halk Müziği Personel Korosu\"",
+      "startAt": "2027-01-13T20:00:00+03:00",
+      "endAt": "2027-01-13T21:00:00+03:00",
+      "place": "Öğrenci Merkezi Yunus Emre Salonu",
+      "venueId": "ogrenci-merkezi",
+      "organiser": "Halk Bilimi Uygulama ve Araştırma Merkezi",
+      "category": "Konser ve Dinletiler",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12ba6c0d0d5.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/turk-halk-muzigi-personel-korosu-1796383227"
     },
     {
       "id": "enstitu-paydas-bulusmalari-1795767686",
