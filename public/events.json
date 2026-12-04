@@ -1,6 +1,6 @@
 {
   "source": "https://www.anadolu.edu.tr/etkinlikler",
-  "updatedAt": "2026-12-03T07:41:03.987Z",
+  "updatedAt": "2026-12-04T06:51:56.889Z",
   "timezone": "Europe/Istanbul",
   "events": [
     {
@@ -38,78 +38,6 @@
       "category": "Tanıtım Aktiviteleri",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afe9ee559f29.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/marketing-anadolu-kulup-tanitim-standi-1792755781"
-    },
-    {
-      "id": "afad-egitimi-1796026372",
-      "title": "\"AFAD Eğitimi\"",
-      "startAt": "2026-12-03T10:00:00+03:00",
-      "endAt": "2026-12-03T12:00:00+03:00",
-      "place": "Bilişim Teknolojileri Meslek Yüksekokulu Konferans Salonu",
-      "venueId": "biltek-myo",
-      "organiser": "Eğitim Fakültesi",
-      "category": "Eğitim",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0d2fc7edb89.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/afad-egitimi-1796026372"
-    },
-    {
-      "id": "dil-ve-konusma-terapisinde-kariyer-yerel-yonetime-bagli-birimlerde-dkt-olmak-1793609053",
-      "title": "\"Dil ve Konuşma Terapisinde Kariyer: Yerel Yönetime Bağlı Birimlerde DKT Olmak\"",
-      "startAt": "2026-12-03T11:30:00+03:00",
-      "endAt": "2026-12-03T12:30:00+03:00",
-      "place": "Sağlık Bilimleri Fakültesi Seminer Salonu",
-      "venueId": null,
-      "organiser": "Sağlık Bilimleri Fakültesi",
-      "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee56828742.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/dil-ve-konusma-terapisinde-kariyer-yerel-yonetime-bagli-birimlerde-dkt-olmak-1793609053"
-    },
-    {
-      "id": "kamu-yonetiminde-dijital-donusum-anayasa-mahkemesinin-yapay-zeka-deneyimi-1795767979",
-      "title": "\"Kamu Yönetiminde Dijital Dönüşüm: Anayasa Mahkemesinin Yapay Zeka Deneyimi\"",
-      "startAt": "2026-12-03T13:00:00+03:00",
-      "endAt": "2026-12-03T15:00:00+03:00",
-      "place": "Çevrimiçi",
-      "venueId": null,
-      "organiser": "Lisansüstü Eğitim Enstitüsü",
-      "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b097260bf956.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/kamu-yonetiminde-dijital-donusum-anayasa-mahkemesinin-yapay-zeka-deneyimi-1795767979"
-    },
-    {
-      "id": "kamu-yonetiminde-dijital-donusum-1792756064",
-      "title": "\"Kamu Yönetiminde Dijital Dönüşüm\"",
-      "startAt": "2026-12-03T14:00:00+03:00",
-      "endAt": "2026-12-03T17:00:00+03:00",
-      "place": "Doç. Dr. İhsan Erkul Konferans Salonu",
-      "venueId": null,
-      "organiser": "Siyasal Bilimler Kulübü",
-      "category": "Konferanslar",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee503587e0.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/kamu-yonetiminde-dijital-donusum-1792756064"
-    },
-    {
-      "id": "3-aralik-dunya-engelliler-gunu-etknligi-1793961651",
-      "title": "\"3 Aralık Dünya Engelliler Günü Etknliği\"",
-      "startAt": "2026-12-03T14:00:00+03:00",
-      "endAt": "2026-12-03T18:00:00+03:00",
-      "place": "Öğrenci Merkezi Yunus Emre Salonu",
-      "venueId": "ogrenci-merkezi",
-      "organiser": "Eğitim Fakültesi",
-      "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee57f882c9.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/3-aralik-dunya-engelliler-gunu-etknligi-1793961651"
-    },
-    {
-      "id": "orhan-mert-keser-kontrbas-sinifi-konseri-1795163929",
-      "title": "Orhan Mert Keser ''Kontrbas Sınıfı Konseri''",
-      "startAt": "2026-12-03T19:00:00+03:00",
-      "endAt": "2026-12-03T20:15:00+03:00",
-      "place": "Koral Çalgan Salonu",
-      "venueId": "salon-2003",
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b093b6d36b84.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/orhan-mert-keser-kontrbas-sinifi-konseri-1795163929"
     },
     {
       "id": "staj-hikayem-1794210963",
@@ -412,18 +340,6 @@
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/feyzan-goher-ve-sesin-mistik-hafizasi-sibirya-turklerinde-calgilar-ve-kozmik-1795163495"
     },
     {
-      "id": "genclik-senfoni-orkestrasi-konseri-1785392431",
-      "title": "\"Gençlik Senfoni Orkestrası Konseri\"",
-      "startAt": "2026-12-11T09:00:00+03:00",
-      "endAt": "2026-12-11T17:30:00+03:00",
-      "place": "Öğrenci Mrekezi Yunus Emre Salonu",
-      "venueId": "ogrenci-merkezi",
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee6faa240c.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/genclik-senfoni-orkestrasi-konseri-1785392431"
-    },
-    {
       "id": "kadin-haklari-konferans-1794999254",
       "title": "\"Kadın Hakları Konferans\"",
       "startAt": "2026-12-11T13:00:00+03:00",
@@ -446,6 +362,18 @@
       "category": "Konser ve Dinletiler",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0049355bc23.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/burcin-barut-dikicigiller-flut-sinif-konseri-1795163423"
+    },
+    {
+      "id": "genclik-senfoni-orkestrasi-konseri-1785392431",
+      "title": "\"Gençlik Senfoni Orkestrası Konseri\"",
+      "startAt": "2026-12-11T20:00:00+03:00",
+      "endAt": "2026-12-11T21:30:00+03:00",
+      "place": "Öğrenci Mrekezi Yunus Emre Salonu",
+      "venueId": "ogrenci-merkezi",
+      "organiser": "Devlet Konservatuvarı",
+      "category": "Konser ve Dinletiler",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee6faa240c.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/genclik-senfoni-orkestrasi-konseri-1785392431"
     },
     {
       "id": "comweek11-1781008112",
@@ -1178,6 +1106,18 @@
       "category": "Seminerler",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b09758a9b42b.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/istatiksel-analiz-oncesinde-veri-hazirlama-ve-varsayim-kontrolu-sikca-yapilan-1795767483"
+    },
+    {
+      "id": "enstitu-paydas-bulusmalari-1795768791",
+      "title": "\"Enstitü-Paydaş Buluşmaları\"",
+      "startAt": "2027-03-03T13:00:00+03:00",
+      "endAt": "2027-03-03T15:00:00+03:00",
+      "place": "Çevrimiçi",
+      "venueId": null,
+      "organiser": "Lisansüstü Eğitim Enstitüsü",
+      "category": "Seminerler",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b09727e030a7.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/enstitu-paydas-bulusmalari-1795768791"
     }
   ]
 }
