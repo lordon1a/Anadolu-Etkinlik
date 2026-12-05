@@ -1,6 +1,6 @@
 {
   "source": "https://www.anadolu.edu.tr/etkinlikler",
-  "updatedAt": "2026-12-05T10:51:53.176Z",
+  "updatedAt": "2026-12-05T20:38:33.607Z",
   "timezone": "Europe/Istanbul",
   "events": [
     {
@@ -28,18 +28,6 @@
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/18-uluslararasi-anadolu-kaligrafi-tipografi-festivali-yunus-emre-sergisi-1792483401"
     },
     {
-      "id": "yapay-zeka-ve-insanligin-gelecegi-2-1795785604",
-      "title": "\"Yapay Zeka ve İnsanlığın Geleceği 2\"",
-      "startAt": "2026-12-04T09:00:00+03:00",
-      "endAt": "2026-12-05T18:00:00+03:00",
-      "place": "Öğrenci Merkezi Nasrettin Hoca Salonu",
-      "venueId": "ogrenci-merkezi",
-      "organiser": "Anadolu Üniversitesi, Cihannüma, Tekder",
-      "category": "Eğitim",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0982598ebb9.jpeg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/yapay-zeka-ve-insanligin-gelecegi-2-1795785604"
-    },
-    {
       "id": "sifirin-altinda-marketing26-1782904064",
       "title": "\"Sıfırın Altında Marketing'26\"",
       "startAt": "2026-12-05T08:30:00+03:00",
@@ -50,42 +38,6 @@
       "category": "Konferanslar",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee5fd1e8ef.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/sifirin-altinda-marketing26-1782904064"
-    },
-    {
-      "id": "ruba-pekdemir-peker-resitali-1795163890",
-      "title": "Ruba Pekdemir Peker \"Resitali\"",
-      "startAt": "2026-12-05T17:00:00+03:00",
-      "endAt": "2026-12-05T18:00:00+03:00",
-      "place": "Koral Çalgan Salonu",
-      "venueId": "salon-2003",
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc52ee2bc0.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/ruba-pekdemir-peker-resitali-1795163890"
-    },
-    {
-      "id": "karakaya-egitim-kampi-1794899583",
-      "title": "\"Karakaya Eğitim Kampı\"",
-      "startAt": "2026-12-05T17:00:00+03:00",
-      "endAt": "2026-12-05T23:00:00+03:00",
-      "place": "Sivrihisar/Karakaya",
-      "venueId": null,
-      "organiser": "Doğa Sporları Kulübü",
-      "category": "Geziler ve Turlar",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee61c00674.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/karakaya-egitim-kampi-1794899583"
-    },
-    {
-      "id": "ruba-pekdemir-peker-sinif-konseri-1795163810",
-      "title": "Ruba Pekdemir Peker \"Sınıf Konseri\"",
-      "startAt": "2026-12-05T18:30:00+03:00",
-      "endAt": "2026-12-05T20:30:00+03:00",
-      "place": "Koral Çalgan Salonu",
-      "venueId": "salon-2003",
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0027f9caca7.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/ruba-pekdemir-peker-sinif-konseri-1795163810"
     },
     {
       "id": "emk-ve-emos-tanitimkultur-gezisi-tanitim-standi-1796379857",
