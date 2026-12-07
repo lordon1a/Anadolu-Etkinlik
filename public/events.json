@@ -1,6 +1,6 @@
 {
   "source": "https://www.anadolu.edu.tr/etkinlikler",
-  "updatedAt": "2026-12-07T03:34:32.326Z",
+  "updatedAt": "2026-12-07T15:35:39.118Z",
   "timezone": "Europe/Istanbul",
   "events": [
     {
@@ -52,18 +52,6 @@
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/tanitim-standi-1795780428"
     },
     {
-      "id": "tezhip-atolyesi-1796382908",
-      "title": "\"Tezhip Atölyesi\"",
-      "startAt": "2026-12-07T10:00:00+03:00",
-      "endAt": "2026-12-07T13:00:00+03:00",
-      "place": "Çağdaş Sanatlar Müzesi",
-      "venueId": "cagdas-muze",
-      "organiser": "Güzel Sanatlar Fakültesi",
-      "category": "Eğitim",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12baeb95337.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/tezhip-atolyesi-1796382908"
-    },
-    {
       "id": "goknil-ozkok-sezener-ve-evren-buyukburc-erol-viola-ve-piyano-resitali-1795163726",
       "title": "Göknil Özkök Sezener ve Evren Büyükburç Erol \"Viola ve Piyano Resitali\"",
       "startAt": "2026-12-07T18:00:00+03:00",
@@ -110,6 +98,18 @@
       "category": "Konser ve Dinletiler",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12b9a18829d.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/irem-celikten-hepguler-piyano-resitali-1795163609"
+    },
+    {
+      "id": "erisilebilir-erasmus-hareketlilik-firsatlarini-kesfet-deneyimlerini-paylas-1796628741",
+      "title": "\"Erişilebilir Erasmus: Hareketlilik Fırsatlarını Keşfet, Deneyimlerini Paylaş!\"",
+      "startAt": "2026-12-09T10:00:00+03:00",
+      "endAt": "2026-12-09T12:00:00+03:00",
+      "place": "Engelliler Entegre Yüksekokulu Çok Amaçlı Toplantı Salonu",
+      "venueId": null,
+      "organiser": "Uluslararası İlişkiler Koordinatörlüğü, Engelliler Entegre Y",
+      "category": "Seminerler",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b1660b3e359e.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/erisilebilir-erasmus-hareketlilik-firsatlarini-kesfet-deneyimlerini-paylas-1796628741"
     },
     {
       "id": "emyo-iyilikte-bulusma-gunleri-4-1796382803",
@@ -290,6 +290,18 @@
       "category": "Geziler ve Turlar",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee72bb6056.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/karakaya-egitim-kampi-1794899505"
+    },
+    {
+      "id": "ozge-guncan-piyano-sinif-konseri-1795163773",
+      "title": "Özge Güncan ''Piyano Sınıf Konseri''",
+      "startAt": "2026-12-12T19:00:00+03:00",
+      "endAt": "2026-12-12T20:15:00+03:00",
+      "place": "Koral Çalgan Salonu",
+      "venueId": "salon-2003",
+      "organiser": "Devlet Konservatuvarı",
+      "category": "Konser ve Dinletiler",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc4d262b9f.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/ozge-guncan-piyano-sinif-konseri-1795163773"
     },
     {
       "id": "evlilik-oncesi-egitim-ve-aile-egitim-programi-1796382380",
