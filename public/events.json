@@ -1,6 +1,6 @@
 {
   "source": "https://www.anadolu.edu.tr/etkinlikler",
-  "updatedAt": "2026-12-08T05:07:45.870Z",
+  "updatedAt": "2026-12-08T18:41:23.279Z",
   "timezone": "Europe/Istanbul",
   "events": [
     {
@@ -28,18 +28,6 @@
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/18-uluslararasi-anadolu-kaligrafi-tipografi-festivali-yunus-emre-sergisi-1792483401"
     },
     {
-      "id": "emk-ve-emos-tanitimkultur-gezisi-tanitim-standi-1796379857",
-      "title": "\"EMK ve EMÖS Tanıtım/Kültür Gezisi Tanıtım Standı\"",
-      "startAt": "2026-12-06T09:00:00+03:00",
-      "endAt": "2026-12-08T17:00:00+03:00",
-      "place": "KYK ve Bankamatikler önü",
-      "venueId": "kyk-bankamatikler",
-      "organiser": "Endüstri Mühendisliği Kulübü",
-      "category": "Tanıtım Aktiviteleri",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b129496ba5c7.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/emk-ve-emos-tanitimkultur-gezisi-tanitim-standi-1796379857"
-    },
-    {
       "id": "tanitim-standi-1795780428",
       "title": "\"Tanıtım Standı\"",
       "startAt": "2026-12-07T09:00:00+03:00",
@@ -52,42 +40,6 @@
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/tanitim-standi-1795780428"
     },
     {
-      "id": "fundamentals-of-audit26-1796026447",
-      "title": "\"Fundamentals of Audit'26\"",
-      "startAt": "2026-12-08T09:00:00+03:00",
-      "endAt": "2026-12-08T17:00:00+03:00",
-      "place": "Öğrenci Merkezi Nasrettin Hoca Salonu ve Fuaye Alanı",
-      "venueId": "ogrenci-merkezi",
-      "organiser": "Denetim Kulübü",
-      "category": "Konferanslar",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc308f3a91.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/fundamentals-of-audit26-1796026447"
-    },
-    {
-      "id": "lilian-tonella-tuzun-piyano-sinif-konseri-1795163649",
-      "title": "Lilian Tonella Tüzün ''Piyano Sınıf Konseri''",
-      "startAt": "2026-12-08T13:00:00+03:00",
-      "endAt": "2026-12-08T14:00:00+03:00",
-      "place": "Koral Çalgan Salonu",
-      "venueId": "salon-2003",
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b004a2954e50.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/lilian-tonella-tuzun-piyano-sinif-konseri-1795163649"
-    },
-    {
-      "id": "irem-celikten-hepguler-piyano-resitali-1795163609",
-      "title": "İrem Çelikten Hepgüler \"Piyano Resitali\"",
-      "startAt": "2026-12-08T19:00:00+03:00",
-      "endAt": "2026-12-08T19:30:00+03:00",
-      "place": "Koral Çalgan Salonu",
-      "venueId": "salon-2003",
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12b9a18829d.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/irem-celikten-hepguler-piyano-resitali-1795163609"
-    },
-    {
       "id": "erisilebilir-erasmus-hareketlilik-firsatlarini-kesfet-deneyimlerini-paylas-1796628741",
       "title": "\"Erişilebilir Erasmus: Hareketlilik Fırsatlarını Keşfet, Deneyimlerini Paylaş!\"",
       "startAt": "2026-12-09T10:00:00+03:00",
@@ -98,18 +50,6 @@
       "category": "Seminerler",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b1660b3e359e.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/erisilebilir-erasmus-hareketlilik-firsatlarini-kesfet-deneyimlerini-paylas-1796628741"
-    },
-    {
-      "id": "emyo-iyilikte-bulusma-gunleri-4-1796382803",
-      "title": "\"EMYO İyilikte Buluşma Günleri 4\"",
-      "startAt": "2026-12-09T11:00:00+03:00",
-      "endAt": "2026-12-09T16:00:00+03:00",
-      "place": "EMYO Fuaye Alanı",
-      "venueId": "ogrenci-merkezi",
-      "organiser": "EMYO",
-      "category": "Kampanyalar",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12baa58500b.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/emyo-iyilikte-bulusma-gunleri-4-1796382803"
     },
     {
       "id": "akademik-metin-yazimi-ve-cevirisinde-yapay-zeka-kullanimi-demokratiklesme-mi-1795767916",
@@ -400,6 +340,18 @@
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/deli-kizin-turkusu-ruh-sagligi-1791188099"
     },
     {
+      "id": "bozkir-ritminden-modern-kampuslere-kazakistanda-yuksekogretim-sanat-ve-yasam-1796716285",
+      "title": "\"Bozkır Ritminden Modern Kampüslere: Kazakistan'da Yükseköğretim, Sanat ve Yaşam\"",
+      "startAt": "2026-12-16T14:00:00+03:00",
+      "endAt": "2026-12-16T16:00:00+03:00",
+      "place": "Faris Akarsu Salonu",
+      "venueId": null,
+      "organiser": "Türk Dünyası Uygulama ve Araştırma Merkezi",
+      "category": "Seminerler",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b17b6e545527.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/bozkir-ritminden-modern-kampuslere-kazakistanda-yuksekogretim-sanat-ve-yasam-1796716285"
+    },
+    {
       "id": "t-ufuk-serter-korno-sinif-konseri-1795163379",
       "title": "T. Ufuk Serter \"Korno Sınıf Konseri\"",
       "startAt": "2026-12-16T19:00:00+03:00",
@@ -626,6 +578,18 @@
       "category": "Seminerler",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b09756ab811e.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/lisansustu-sureclerde-yayin-yapilacak-dergilerin-belirlenmesi-1795767745"
+    },
+    {
+      "id": "emyo-iyilikte-bulusma-gunleri-4-1796382803",
+      "title": "\"EMYO İyilikte Buluşma Günleri 4\"",
+      "startAt": "2026-12-23T13:00:00+03:00",
+      "endAt": "2026-12-23T16:00:00+03:00",
+      "place": "EMYO Fuaye Alanı",
+      "venueId": "ogrenci-merkezi",
+      "organiser": "EMYO",
+      "category": "Kampanyalar",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12baa58500b.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/emyo-iyilikte-bulusma-gunleri-4-1796382803"
     },
     {
       "id": "bestecilik-ve-orkestra-sefligi-ana-sanat-dali-bestecilik-programi-konseri-1795160028",
