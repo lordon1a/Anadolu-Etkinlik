@@ -1,6 +1,6 @@
 {
   "source": "https://www.anadolu.edu.tr/etkinlikler",
-  "updatedAt": "2026-12-09T04:51:29.808Z",
+  "updatedAt": "2026-12-09T21:15:42.184Z",
   "timezone": "Europe/Istanbul",
   "events": [
     {
@@ -38,66 +38,6 @@
       "category": "Tanıtım Aktiviteleri",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc322c2fc6.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/tanitim-standi-1795780428"
-    },
-    {
-      "id": "erisilebilir-erasmus-hareketlilik-firsatlarini-kesfet-deneyimlerini-paylas-1796628741",
-      "title": "\"Erişilebilir Erasmus: Hareketlilik Fırsatlarını Keşfet, Deneyimlerini Paylaş!\"",
-      "startAt": "2026-12-09T10:00:00+03:00",
-      "endAt": "2026-12-09T12:00:00+03:00",
-      "place": "Engelliler Entegre Yüksekokulu Çok Amaçlı Toplantı Salonu",
-      "venueId": null,
-      "organiser": "Uluslararası İlişkiler Koordinatörlüğü, Engelliler Entegre Y",
-      "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b1660b3e359e.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/erisilebilir-erasmus-hareketlilik-firsatlarini-kesfet-deneyimlerini-paylas-1796628741"
-    },
-    {
-      "id": "akademik-metin-yazimi-ve-cevirisinde-yapay-zeka-kullanimi-demokratiklesme-mi-1795767916",
-      "title": "\"Akademik Metin Yazımı ve Çevirisinde Yapay Zeka Kullanımı: Demokratikleşme Mİ, Tek Tipleşme Mİ?\"",
-      "startAt": "2026-12-09T13:00:00+03:00",
-      "endAt": "2026-12-09T15:00:00+03:00",
-      "place": "Çevrimiçi",
-      "venueId": null,
-      "organiser": "Lisansüstü Eğitim Enstitüsü",
-      "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b097326412a3.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/akademik-metin-yazimi-ve-cevirisinde-yapay-zeka-kullanimi-demokratiklesme-mi-1795767916"
-    },
-    {
-      "id": "ofke-kontrolu-semineri-1792482981",
-      "title": "\"Öfke Kontrolü Semineri\"",
-      "startAt": "2026-12-09T14:00:00+03:00",
-      "endAt": "2026-12-09T15:00:00+03:00",
-      "place": "Öğrenci Merkezi Nasrettin Hoca Salonu",
-      "venueId": "ogrenci-merkezi",
-      "organiser": "Psikolojik Danışma ve Rehberlik Merkezi",
-      "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afee6383c154.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/ofke-kontrolu-semineri-1792482981"
-    },
-    {
-      "id": "dijital-kulturde-romantik-birliktelik-pratiklerin-degisimi-1796023252",
-      "title": "\"Dijital Kültürde Romantik Birliktelik Pratiklerin Değişimi\"",
-      "startAt": "2026-12-09T18:00:00+03:00",
-      "endAt": "2026-12-09T19:30:00+03:00",
-      "place": "Çevrimiçi",
-      "venueId": null,
-      "organiser": "Edebiyat Fakültesi",
-      "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc2cc41ddb.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/dijital-kulturde-romantik-birliktelik-pratiklerin-degisimi-1796023252"
-    },
-    {
-      "id": "seniz-serter-ogrenci-konseri-1795163555",
-      "title": "Şeniz Serter ''Öğrenci Konseri\"",
-      "startAt": "2026-12-09T19:00:00+03:00",
-      "endAt": "2026-12-09T19:50:00+03:00",
-      "place": "Koral Çalgan Salonu",
-      "venueId": "salon-2003",
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12b9cfda658.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/seniz-serter-ogrenci-konseri-1795163555"
     },
     {
       "id": "resmi-burslu-ogrencilere-yonelik-uyum-programi-1794565592",
