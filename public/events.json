@@ -1,6 +1,6 @@
 {
   "source": "https://www.anadolu.edu.tr/etkinlikler",
-  "updatedAt": "2026-12-17T01:26:53.518Z",
+  "updatedAt": "2026-12-17T08:32:53.909Z",
   "timezone": "Europe/Istanbul",
   "events": [
     {
@@ -722,6 +722,18 @@
       "category": "Seminerler",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b09733f6a8a3.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/icten-disa-inside-out-akademik-yazim-cars-modeli-ile-tersinde-kurgulanan-makale-1795768698"
+    },
+    {
+      "id": "kariyer-zirvesi-1794899383",
+      "title": "\"Kariyer Zirvesi\"",
+      "startAt": "2027-03-17T09:00:00+03:00",
+      "endAt": "2027-03-17T17:00:00+03:00",
+      "place": "Öğrenci Merkezi Nasrettin Hoca Salonu, Yunus Emre Salonu ve Fuaye Alanı",
+      "venueId": "ogrenci-merkezi",
+      "organiser": "Kariyer Merkezi",
+      "category": "Seminerler",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0441a47f207.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/kariyer-zirvesi-1794899383"
     }
   ]
 }
