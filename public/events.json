@@ -1,6 +1,6 @@
 {
   "source": "https://www.anadolu.edu.tr/etkinlikler",
-  "updatedAt": "2026-12-17T08:32:53.909Z",
+  "updatedAt": "2026-12-17T16:40:03.186Z",
   "timezone": "Europe/Istanbul",
   "events": [
     {
@@ -14,66 +14,6 @@
       "category": "Sergiler",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6afea1e852dd1.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/dunya-gozuyle-yunus-emre-1791186999"
-    },
-    {
-      "id": "dil-ve-konusma-terapisinde-kariyer-tip-fakultesi-hastanesinde-dkt-olmak-1793609269",
-      "title": "\"Dil ve Konuşma Terapisinde Kariyer: Tıp Fakültesi Hastanesinde DKT Olmak\"",
-      "startAt": "2026-12-17T11:30:00+03:00",
-      "endAt": "2026-12-17T12:30:00+03:00",
-      "place": "Sağlık Bilimleri Fakültesi Seminer Salonu",
-      "venueId": null,
-      "organiser": "Sağlık Bilimleri Fakültesi",
-      "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6aff01c88ca63.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/dil-ve-konusma-terapisinde-kariyer-tip-fakultesi-hastanesinde-dkt-olmak-1793609269"
-    },
-    {
-      "id": "lisansustu-egitimde-uretken-yapay-zekanin-akademik-calismalarda-etkili-ve-etik-1795767830",
-      "title": "\"Lisansüstü Eğitimde Üretken Yapay Zekanın Akademik Çalışmalarda Etkili ve Etik Kullanımı\"",
-      "startAt": "2026-12-17T13:00:00+03:00",
-      "endAt": "2026-12-17T15:00:00+03:00",
-      "place": "Çevrimiçi",
-      "venueId": null,
-      "organiser": "Lisansüstü Eğitim Enstitüsü",
-      "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0974d8a8769.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/lisansustu-egitimde-uretken-yapay-zekanin-akademik-calismalarda-etkili-ve-etik-1795767830"
-    },
-    {
-      "id": "ab-destekli-projeler-turkiyedeki-gunluk-hayatta-ne-ifade-ediyor-eskisehirin-ab-1796984111",
-      "title": "\"AB Destekli Projeler Türkiye'deki Günlük Hayatta Ne İfade Ediyor? Eskişehir'in AB Projeleri, Deneyimler ve Yeni Ortaklıklar\"",
-      "startAt": "2026-12-17T14:00:00+03:00",
-      "endAt": "2026-12-17T17:00:00+03:00",
-      "place": "İletişim Bilimleri Fakültesi Frig Salonu",
-      "venueId": null,
-      "organiser": "İletişim Bilimleri Fakültesi",
-      "category": "Paneller",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b1fa04b09735.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/ab-destekli-projeler-turkiyedeki-gunluk-hayatta-ne-ifade-ediyor-eskisehirin-ab-1796984111"
-    },
-    {
-      "id": "eskisehir-kurumlararasi-koordinasyon-uluslararasi-goc-politikalari-egitim-1792501009",
-      "title": "\"Eskişehir Kurumlararası Koordinasyon Uluslararası Göç Politikaları Eğitim Çalıştayı\"",
-      "startAt": "2026-12-17T14:00:00+03:00",
-      "endAt": "2026-12-17T17:30:00+03:00",
-      "place": "Öğrenci Merkezi Nasrettin Hoca Salonu",
-      "venueId": "ogrenci-merkezi",
-      "organiser": "Kadın ve Aile Çalışmaları Uygulama ve Araştırma Merkezi Müdü",
-      "category": "Eğitim",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6aff019ae9211.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/eskisehir-kurumlararasi-koordinasyon-uluslararasi-goc-politikalari-egitim-1792501009"
-    },
-    {
-      "id": "14-uluslararasi-muammer-cakir-ogrenci-seramik-yarismasi-odul-toreni-1797320612",
-      "title": "\"13. Uluslararası Muammer Çakır Öğrenci Seramik Yarışması Ödül Töreni\"",
-      "startAt": "2026-12-17T16:00:00+03:00",
-      "endAt": "2026-12-17T18:00:00+03:00",
-      "place": "Güzel Sanatlar Fakültesi Faruk ATAYER Sergi Salonu",
-      "venueId": null,
-      "organiser": "Güzel Sanatlar Fakültesi",
-      "category": "Törenler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b20ef07ee22e.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/14-uluslararasi-muammer-cakir-ogrenci-seramik-yarismasi-odul-toreni-1797320612"
     },
     {
       "id": "hz-mevlananin-819-seb-i-arus-vuslat-yildonumu-sema-toreni-1770119664",
@@ -100,18 +40,6 @@
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/bakir-uflemeli-ve-vurmali-calgilar-konseri-1795163204"
     },
     {
-      "id": "nurettin-topcu-ve-isyani-1791188164",
-      "title": "\"Nurettin Topçu ve İsyan'ı\"",
-      "startAt": "2026-12-18T13:00:00+03:00",
-      "endAt": "2026-12-18T15:00:00+03:00",
-      "place": "Prof. Dr. Taciser Tüfekçi SİVAS Konferans Salonu",
-      "venueId": null,
-      "organiser": "Edebiyat Fakültesi",
-      "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0003c3d06d3.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/nurettin-topcu-ve-isyani-1791188164"
-    },
-    {
       "id": "esra-berkman-muzeyyen-ilkim-duydukoglu-resitali-1795163158",
       "title": "Esra Berkman \"Müzeyyen İlkim Duydukoğlu Resitali\"",
       "startAt": "2026-12-18T15:00:00+03:00",
@@ -122,6 +50,18 @@
       "category": "Konser ve Dinletiler",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0047fe5aa43.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/esra-berkman-muzeyyen-ilkim-duydukoglu-resitali-1795163158"
+    },
+    {
+      "id": "18-aralik-dunya-arapca-gunu-1797508140",
+      "title": "\"18 Aralık Dünya Arapça Günü\"",
+      "startAt": "2026-12-18T15:00:00+03:00",
+      "endAt": "2026-12-18T17:00:00+03:00",
+      "place": "Taciser Tüfekçi Konferans Salonu",
+      "venueId": null,
+      "organiser": "Edebiyat Fakültesi",
+      "category": "Söyleşi",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b23ccf04b112.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/18-aralik-dunya-arapca-gunu-1797508140"
     },
     {
       "id": "sira-gecesi-1794565117",
