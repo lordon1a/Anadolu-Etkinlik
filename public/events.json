@@ -1,6 +1,6 @@
 {
   "source": "https://www.anadolu.edu.tr/etkinlikler",
-  "updatedAt": "2026-12-20T05:13:53.769Z",
+  "updatedAt": "2026-12-20T12:31:20.813Z",
   "timezone": "Europe/Istanbul",
   "events": [
     {
@@ -16,18 +16,6 @@
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/dunya-gozuyle-yunus-emre-1791186999"
     },
     {
-      "id": "ruba-pekdemir-peker-resitali-1795163023",
-      "title": "Ruba Pekdemir Peker \"Resitali\"",
-      "startAt": "2026-12-20T14:00:00+03:00",
-      "endAt": "2026-12-20T15:00:00+03:00",
-      "place": "Koral Çalgan Salonu",
-      "venueId": "salon-2003",
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2287b23a171.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/ruba-pekdemir-peker-resitali-1795163023"
-    },
-    {
       "id": "ruba-pekdemir-peker-sinif-konseri-1795162935",
       "title": "Ruba Pekdemir Peker \"Sınıf Konseri\"",
       "startAt": "2026-12-20T16:00:00+03:00",
@@ -40,18 +28,6 @@
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/ruba-pekdemir-peker-sinif-konseri-1795162935"
     },
     {
-      "id": "ilkay-ak-klarnet-konseri-1795160225",
-      "title": "İlkay Ak ''Klarnet Konseri''",
-      "startAt": "2026-12-21T14:00:00+03:00",
-      "endAt": "2026-12-21T15:00:00+03:00",
-      "place": "Koral Çalgan Salonu",
-      "venueId": "salon-2003",
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b004727c5488.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/ilkay-ak-klarnet-konseri-1795160225"
-    },
-    {
       "id": "micro-kredi-hazirlama-toplantisi-1793961481",
       "title": "\"Micro Kredi Hazırlama Toplantısı\"",
       "startAt": "2026-12-21T14:00:00+03:00",
@@ -62,6 +38,18 @@
       "category": "Toplantılar",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b000435bc36f.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/micro-kredi-hazirlama-toplantisi-1793961481"
+    },
+    {
+      "id": "ilkay-ak-klarnet-konseri-1795160225",
+      "title": "İlkay Ak ''Klarnet Konseri''",
+      "startAt": "2026-12-21T14:00:00+03:00",
+      "endAt": "2026-12-21T15:00:00+03:00",
+      "place": "Koral Çalgan Salonu",
+      "venueId": "salon-2003",
+      "organiser": "Devlet Konservatuvarı",
+      "category": "Konser ve Dinletiler",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b004727c5488.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/ilkay-ak-klarnet-konseri-1795160225"
     },
     {
       "id": "eren-yahsi-sinif-konseri-1795160184",
@@ -590,6 +578,18 @@
       "category": "Seminerler",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0441a47f207.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/kariyer-zirvesi-1794899383"
+    },
+    {
+      "id": "yeap-streamers4-1792501091",
+      "title": "\"YEAP Streamers'4\"",
+      "startAt": "2027-03-20T09:00:00+03:00",
+      "endAt": "2027-03-20T18:00:00+03:00",
+      "place": "Öğrenci Merkezi Yunus Emre Salonu",
+      "venueId": "ogrenci-merkezi",
+      "organiser": "İletişim Kulübü",
+      "category": "Seminerler",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b04426b1f304.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/yeap-streamers4-1792501091"
     }
   ]
 }
