@@ -1,6 +1,6 @@
 {
   "source": "https://www.anadolu.edu.tr/etkinlikler",
-  "updatedAt": "2026-12-21T05:50:05.051Z",
+  "updatedAt": "2026-12-21T15:40:07.843Z",
   "timezone": "Europe/Istanbul",
   "events": [
     {
@@ -16,28 +16,40 @@
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/dunya-gozuyle-yunus-emre-1791186999"
     },
     {
-      "id": "ilkay-ak-klarnet-konseri-1795160225",
-      "title": "İlkay Ak ''Klarnet Konseri''",
-      "startAt": "2026-12-21T14:00:00+03:00",
-      "endAt": "2026-12-21T15:00:00+03:00",
-      "place": "Koral Çalgan Salonu",
-      "venueId": "salon-2003",
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b004727c5488.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/ilkay-ak-klarnet-konseri-1795160225"
+      "id": "uluslararasi-ogrenci-kulubu-oryantasyon-etkinlikleri-1797836646",
+      "title": "\"Uluslararası Öğrenci Kulübü Oryantasyon Etkinlikleri\"",
+      "startAt": "2026-11-11T09:30:00+03:00",
+      "endAt": "2027-06-25T14:00:00+03:00",
+      "place": "Şener Şen Kültür Salonu",
+      "venueId": "ogrenci-merkezi",
+      "organiser": "Uluslararası Öğrenciler Kulübü",
+      "category": "Oryantasyon",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28cefff20dd.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/uluslararasi-ogrenci-kulubu-oryantasyon-etkinlikleri-1797836646"
     },
     {
-      "id": "micro-kredi-hazirlama-toplantisi-1793961481",
-      "title": "\"Micro Kredi Hazırlama Toplantısı\"",
-      "startAt": "2026-12-21T14:00:00+03:00",
-      "endAt": "2026-12-21T15:00:00+03:00",
-      "place": "Öğrenci Merkezi Nasrettin Hoca Salonu",
-      "venueId": "ogrenci-merkezi",
-      "organiser": "Personel Daire Başkanlığı",
-      "category": "Toplantılar",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b000435bc36f.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/micro-kredi-hazirlama-toplantisi-1793961481"
+      "id": "sanal-akademi-kulubu-tanitim-standi-1797836455",
+      "title": "\"Sanal Akademi Kulübü Tanıtım Standı\"",
+      "startAt": "2026-12-21T09:00:00+03:00",
+      "endAt": "2026-12-25T17:00:00+03:00",
+      "place": "KYK ve Bankamatikler önü",
+      "venueId": "kyk-bankamatikler",
+      "organiser": "Sanal Akademi Kulübü",
+      "category": "Tanıtım Aktiviteleri",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28ce4f6f77c.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/sanal-akademi-kulubu-tanitim-standi-1797836455"
+    },
+    {
+      "id": "mobil-sigara-birakma-polikliniklerinin-farkindalik-faaliyetleri-1797857199",
+      "title": "\"Mobil Sigara Bırakma Poliklinikleri'nin Farkındalık Faaliyetleri\"",
+      "startAt": "2026-12-21T10:00:00+03:00",
+      "endAt": "2026-12-27T15:00:00+03:00",
+      "place": "KYK ve Bankamatikler Önü",
+      "venueId": "kyk-bankamatikler",
+      "organiser": "İlçe Sağlık Müdürlüğü",
+      "category": "Kampanyalar",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b291f9392d0b.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/mobil-sigara-birakma-polikliniklerinin-farkindalik-faaliyetleri-1797857199"
     },
     {
       "id": "eren-yahsi-sinif-konseri-1795160184",
@@ -50,6 +62,30 @@
       "category": "Konser ve Dinletiler",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0047511d6e3.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/eren-yahsi-sinif-konseri-1795160184"
+    },
+    {
+      "id": "fitbes-gingerbread-cookie-yapim-workshopu-1797837477",
+      "title": "\"FitBes-Gingerbread Cookie Yapım Workshopu\"",
+      "startAt": "2026-12-22T12:00:00+03:00",
+      "endAt": "2026-12-22T15:00:00+03:00",
+      "place": "Sağlık Bilimleri Fakültesi Beslenme İlkeleri Laboratuvarı",
+      "venueId": null,
+      "organiser": "Beslenme ve Diyetetik Kulübü",
+      "category": "Eğitim",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28d26737654.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/fitbes-gingerbread-cookie-yapim-workshopu-1797837477"
+    },
+    {
+      "id": "fikirden-yayina-mobil-oyun-gelistirme-1797838062",
+      "title": "\"Fikirden Yayına Mobil Oyun Geliştirme\"",
+      "startAt": "2026-12-22T14:00:00+03:00",
+      "endAt": "2026-12-22T17:00:00+03:00",
+      "place": "Bilişim Bloğu Konferans Salonu",
+      "venueId": "biltek-myo",
+      "organiser": "Bilişim Teknolojileri Meslek Yüksekokulu",
+      "category": "Söyleşiler",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28d49f10f75.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/fikirden-yayina-mobil-oyun-gelistirme-1797838062"
     },
     {
       "id": "ezgi-gonlum-yalin-sinif-konseri-1795160147",
@@ -74,6 +110,42 @@
       "category": "Konser ve Dinletiler",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0046eba71dd.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/ozlem-sumer-ogrenci-keman-resitali-1795160096"
+    },
+    {
+      "id": "meclis-simulasyonu-1797837108",
+      "title": "\"Meclis Simülasyonu\"",
+      "startAt": "2026-12-23T09:00:00+03:00",
+      "endAt": "2026-12-23T17:00:00+03:00",
+      "place": "Eskişehir Büyükşehir Belediyesi Meclis Salonu",
+      "venueId": null,
+      "organiser": "Siyasal Bilimler Kulübü",
+      "category": "Eğitim",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28d0f783daa.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/meclis-simulasyonu-1797837108"
+    },
+    {
+      "id": "geleneksel-ceket-giydirme-toreni-1797836185",
+      "title": "\"Geleneksel Ceket Giydirme Töreni\"",
+      "startAt": "2026-12-23T10:00:00+03:00",
+      "endAt": "2026-12-23T12:00:00+03:00",
+      "place": "Şener Şen Kültür Salonu",
+      "venueId": "ogrenci-merkezi",
+      "organiser": "Turizm Fakültesi",
+      "category": "Törenler",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28cd45d2295.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/geleneksel-ceket-giydirme-toreni-1797836185"
+    },
+    {
+      "id": "siyasal-bilimler-kulubu-tanitim-standi-1797836311",
+      "title": "\"Siyasal Bilimler Kulübü Tanıtım Standı\"",
+      "startAt": "2026-12-23T12:00:00+03:00",
+      "endAt": "2026-12-23T16:00:00+03:00",
+      "place": "KYK ve Bankamatikler Önü",
+      "venueId": "kyk-bankamatikler",
+      "organiser": "Siyasal Bilimler Kulübü",
+      "category": "Tanıtım Aktiviteleri",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28cdc80b356.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/siyasal-bilimler-kulubu-tanitim-standi-1797836311"
     },
     {
       "id": "lisansustu-sureclerde-yayin-yapilacak-dergilerin-belirlenmesi-1795767745",
@@ -124,6 +196,18 @@
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/istanbulda-kuslarla-cokturlu-karsilasmalar-avcilar-kafesciler-ve-gozlemciler-1796383610"
     },
     {
+      "id": "konya-sehrine-gezi-1797837229",
+      "title": "\"Konya Şehrine Gezi\"",
+      "startAt": "2026-12-24T02:00:00+03:00",
+      "endAt": "2026-12-24T17:00:00+03:00",
+      "place": "Konya",
+      "venueId": null,
+      "organiser": "Genç kızılay kulübü",
+      "category": "Geziler ve Turlar",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28d1a845771.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/konya-sehrine-gezi-1797837229"
+    },
+    {
       "id": "dil-ve-konusma-terapisinde-kariyer-ozel-egitim-ve-rehabiklitasyon-merkezinde-1793609225",
       "title": "\"Dil ve Konuşma Terapisinde Kariyer: Özel Eğitim ve Rehabiklitasyon Merkezinde DKT Olmak\"",
       "startAt": "2026-12-24T11:30:00+03:00",
@@ -134,18 +218,6 @@
       "category": "Seminerler",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0004a9c71a0.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/dil-ve-konusma-terapisinde-kariyer-ozel-egitim-ve-rehabiklitasyon-merkezinde-1793609225"
-    },
-    {
-      "id": "ilkay-ak-klarnet-konseri-1795164009",
-      "title": "İlkay Ak ''Klarnet Konseri''",
-      "startAt": "2026-12-24T14:00:00+03:00",
-      "endAt": "2026-12-24T15:00:00+03:00",
-      "place": "Koral Çalgan Salonu",
-      "venueId": "salon-2003",
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b004699b72f6.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/ilkay-ak-klarnet-konseri-1795164009"
     },
     {
       "id": "akademik-yasamda-bilincli-farkindalik-kendimizden-sinifa-1797320904",
@@ -230,6 +302,18 @@
       "category": "Konferanslar",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0fc224e3028.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/3g-world-1795780377"
+    },
+    {
+      "id": "satranc-turnuvasi-1797837874",
+      "title": "\"Satranç Turnuvası\"",
+      "startAt": "2026-12-26T12:30:00+03:00",
+      "endAt": "2026-12-26T19:30:00+03:00",
+      "place": "Anadolu Üniversitesi Spor Salonu",
+      "venueId": null,
+      "organiser": "Zeka Oyunları Kulübü",
+      "category": "Spor Etkinlikleri",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28d3e4e4a22.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/satranc-turnuvasi-1797837874"
     },
     {
       "id": "karakaya-egitim-kampi-1794899449",
@@ -374,6 +458,18 @@
       "category": "Konser ve Dinletiler",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b04455da6594.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/yayli-calgilar-ve-piyano-ana-sanat-dali-ogrencileri-oda-muzigi-konseri-2-1795159477"
+    },
+    {
+      "id": "kariyer-gunu-1797837018",
+      "title": "\"Kariyer Günü\"",
+      "startAt": "2026-12-31T13:00:00+03:00",
+      "endAt": "2026-12-31T15:00:00+03:00",
+      "place": "Sağlık Bilimleri Fakültesi Konferans Salonu",
+      "venueId": null,
+      "organiser": "Dil ve Konuşma Terapisi Kulübü",
+      "category": "Seminerler",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28d07786499.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/kariyer-gunu-1797837018"
     },
     {
       "id": "mandala-sergisi-1788959527",
