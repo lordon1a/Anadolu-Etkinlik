@@ -1,6 +1,6 @@
 {
   "source": "https://www.anadolu.edu.tr/etkinlikler",
-  "updatedAt": "2026-12-23T11:35:25.457Z",
+  "updatedAt": "2026-12-23T19:04:58.040Z",
   "timezone": "Europe/Istanbul",
   "events": [
     {
@@ -12,7 +12,7 @@
       "venueId": null,
       "organiser": "Yunus Emre Yazı Sanatları Müzesi",
       "category": "Sergiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2baab95374b.jpeg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc64a60cb3.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/dunya-gozuyle-yunus-emre-1791186999"
     },
     {
@@ -24,7 +24,7 @@
       "venueId": "ogrenci-merkezi",
       "organiser": "Uluslararası Öğrenciler Kulübü",
       "category": "Oryantasyon",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28cefff20dd.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc67d385dc.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/uluslararasi-ogrenci-kulubu-oryantasyon-etkinlikleri-1797836646"
     },
     {
@@ -52,87 +52,15 @@
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/mobil-sigara-birakma-polikliniklerinin-farkindalik-faaliyetleri-1797857199"
     },
     {
-      "id": "meclis-simulasyonu-1797837108",
-      "title": "\"Meclis Simülasyonu\"",
-      "startAt": "2026-12-23T09:00:00+03:00",
-      "endAt": "2026-12-23T17:00:00+03:00",
-      "place": "Eskişehir Büyükşehir Belediyesi Meclis Salonu",
-      "venueId": null,
-      "organiser": "Siyasal Bilimler Kulübü",
-      "category": "Eğitim",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28d0f783daa.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/meclis-simulasyonu-1797837108"
-    },
-    {
-      "id": "siyasal-bilimler-kulubu-tanitim-standi-1797836311",
-      "title": "\"Siyasal Bilimler Kulübü Tanıtım Standı\"",
-      "startAt": "2026-12-23T12:00:00+03:00",
-      "endAt": "2026-12-23T16:00:00+03:00",
-      "place": "KYK ve Bankamatikler Önü",
-      "venueId": "kyk-bankamatikler",
-      "organiser": "Siyasal Bilimler Kulübü",
-      "category": "Tanıtım Aktiviteleri",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28cdc80b356.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/siyasal-bilimler-kulubu-tanitim-standi-1797836311"
-    },
-    {
-      "id": "emyo-iyilikte-bulusma-gunleri-4-1796382803",
-      "title": "\"EMYO İyilikte Buluşma Günleri 4\"",
-      "startAt": "2026-12-23T13:00:00+03:00",
-      "endAt": "2026-12-23T16:00:00+03:00",
-      "place": "EMYO Fuaye Alanı",
-      "venueId": "ogrenci-merkezi",
-      "organiser": "EMYO",
-      "category": "Kampanyalar",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12baa58500b.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/emyo-iyilikte-bulusma-gunleri-4-1796382803"
-    },
-    {
-      "id": "lisansustu-sureclerde-yayin-yapilacak-dergilerin-belirlenmesi-1795767745",
-      "title": "\"Lisansüstü Süreçlerde Yayın Yapılacak Dergilerin Belirlenmesi\"",
-      "startAt": "2026-12-23T13:00:00+03:00",
-      "endAt": "2026-12-23T15:00:00+03:00",
-      "place": "Çevrimiçi",
-      "venueId": null,
-      "organiser": "Lisansüstü Eğitim Enstitüsü",
-      "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ba1546c3e1.jpeg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/lisansustu-sureclerde-yayin-yapilacak-dergilerin-belirlenmesi-1795767745"
-    },
-    {
-      "id": "bestecilik-ve-orkestra-sefligi-ana-sanat-dali-bestecilik-programi-konseri-1795160028",
-      "title": "\"Bestecilik ve Orkestra Şefliği Ana Sanat Dalı Bestecilik Programı Konseri\"",
-      "startAt": "2026-12-23T17:00:00+03:00",
-      "endAt": "2026-12-23T18:00:00+03:00",
-      "place": "Koral Çalgan Salonu",
-      "venueId": "salon-2003",
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ba169051fc.jpeg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/bestecilik-ve-orkestra-sefligi-ana-sanat-dali-bestecilik-programi-konseri-1795160028"
-    },
-    {
-      "id": "istanbulda-kuslarla-cokturlu-karsilasmalar-avcilar-kafesciler-ve-gozlemciler-1796383610",
-      "title": "\"İstanbul'da Kuşlarla Çoktürlü Karşılaşmalar: Avcılar, Kafesçiler ve Gözlemciler\"",
-      "startAt": "2026-12-23T19:30:00+03:00",
-      "endAt": "2026-12-23T22:00:00+03:00",
-      "place": "Çevrimiçi",
-      "venueId": null,
-      "organiser": "Edebiyat Fakültesi",
-      "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b12ba3be9f0a.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/istanbulda-kuslarla-cokturlu-karsilasmalar-avcilar-kafesciler-ve-gozlemciler-1796383610"
-    },
-    {
       "id": "konya-sehrine-gezi-1797837229",
       "title": "\"Konya Şehrine Gezi\"",
       "startAt": "2026-12-24T02:00:00+03:00",
       "endAt": "2026-12-24T17:00:00+03:00",
       "place": "Konya",
       "venueId": null,
-      "organiser": "Genç kızılay kulübü",
+      "organiser": "Genç Kızılay Kulübü",
       "category": "Geziler ve Turlar",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28d1a845771.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc1ce32d47.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/konya-sehrine-gezi-1797837229"
     },
     {
@@ -144,7 +72,7 @@
       "venueId": null,
       "organiser": "Sağlık Bilimleri Fakültesi",
       "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ba19eb1751.jpeg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc2a59dd40.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/dil-ve-konusma-terapisinde-kariyer-ozel-egitim-ve-rehabiklitasyon-merkezinde-1793609225"
     },
     {
@@ -156,7 +84,7 @@
       "venueId": "egitim",
       "organiser": "Eğitim ve Öğretim Koordinatörlüğü",
       "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b214564a6e18.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc2e10cd80.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/akademik-yasamda-bilincli-farkindalik-kendimizden-sinifa-1797320904"
     },
     {
@@ -180,7 +108,7 @@
       "venueId": "ogrenci-merkezi",
       "organiser": "Devlet Konservatuvarı",
       "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ba1d166e88.jpeg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc311c5c83.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/yeni-yil-konseri-1785393843"
     },
     {
@@ -192,7 +120,7 @@
       "venueId": "biltek-myo",
       "organiser": "DİLKOM",
       "category": "Eğitim",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0005992dd57.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc33f828b6.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/floortime-egitimi-1794211997"
     },
     {
@@ -204,7 +132,7 @@
       "venueId": "ogrenci-merkezi",
       "organiser": "Eğitim Fakültesi",
       "category": "Törenler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ba1ef33f92.jpeg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc37f90ece.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/prof-dr-yahya-ozsoy-toplum-hizmetleri-odul-toreni-1792482747"
     },
     {
@@ -228,7 +156,7 @@
       "venueId": "ogrenci-merkezi",
       "organiser": "Sanal Akademi Kulübü",
       "category": "Konferanslar",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bab14d2e26.jpeg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc39ba12d4.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/3g-world-1795780377"
     },
     {
@@ -240,8 +168,20 @@
       "venueId": null,
       "organiser": "Zeka Oyunları Kulübü",
       "category": "Spor Etkinlikleri",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28d3e4e4a22.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc3bf1d720.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/satranc-turnuvasi-1797837874"
+    },
+    {
+      "id": "piyano-ana-sanat-dali-bolum-konserleri-1-1795159783",
+      "title": "\"Piyano Anasanat Dalı İlköğretim/Lise/Lisans Öğrencileri Bölüm Konserleri-I\"",
+      "startAt": "2026-12-26T17:00:00+03:00",
+      "endAt": "2026-12-26T18:00:00+03:00",
+      "place": "Koral Çalgan Salonu",
+      "venueId": "salon-2003",
+      "organiser": "Devlet Konservatuvarı",
+      "category": "Konser ve Dinletiler",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bb4a3b93f0.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/piyano-ana-sanat-dali-bolum-konserleri-1-1795159783"
     },
     {
       "id": "karakaya-egitim-kampi-1794899449",
@@ -252,31 +192,19 @@
       "venueId": null,
       "organiser": "Doğa Sporları Kulübü",
       "category": "Geziler ve Turlar",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b00053d916ed.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc4bf9c397.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/karakaya-egitim-kampi-1794899449"
     },
     {
-      "id": "piyano-ana-sanat-dali-bolum-konserleri-1-1795159783",
-      "title": "\"Piyano Ana Sanat Dalı Bölüm Konserleri 1\"",
-      "startAt": "2026-12-26T19:00:00+03:00",
-      "endAt": "2026-12-26T21:00:00+03:00",
-      "place": "Koral Çalgan Salonu",
-      "venueId": "salon-2003",
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b00463b7a9c3.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/piyano-ana-sanat-dali-bolum-konserleri-1-1795159783"
-    },
-    {
       "id": "piyano-ana-sanat-dali-bolum-konserleri-2-1795159832",
-      "title": "\"Piyano Ana Sanat Dalı Bölüm Konserleri 2\"",
-      "startAt": "2026-12-27T19:00:00+03:00",
-      "endAt": "2026-12-27T21:00:00+03:00",
+      "title": "\"Piyano Anasanat Dalı İlköğretim/Lise/Lisans Öğrencileri Bölüm Konserleri-II\"",
+      "startAt": "2026-12-27T17:00:00+03:00",
+      "endAt": "2026-12-27T18:00:00+03:00",
       "place": "Koral Çalgan Salonu",
       "venueId": "salon-2003",
       "organiser": "Devlet Konservatuvarı",
       "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0045d13f761.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bb4f8765a6.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/piyano-ana-sanat-dali-bolum-konserleri-2-1795159832"
     },
     {
@@ -288,7 +216,7 @@
       "venueId": "ogrenci-merkezi",
       "organiser": "İş Sağlığı ve Güvenliği Koordinatörlüğü",
       "category": "Eğitim",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b1fa081efc20.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc4f4c3ae7.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/temel-is-sagligi-ve-guvenligi-egitimi-1796984162"
     },
     {
@@ -300,7 +228,7 @@
       "venueId": "salon-2003",
       "organiser": "Devlet Konservatuvarı",
       "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b00456e2025d.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc5271481d.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/gitar-sanat-dali-konseri-1795159886"
     },
     {
@@ -336,7 +264,7 @@
       "venueId": null,
       "organiser": "Fotoğrafçılık Kulübü",
       "category": "Geziler ve Turlar",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ba222c25eb.jpeg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc5492b5d0.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/istanbul-gezisi-1795768845"
     },
     {
@@ -348,19 +276,19 @@
       "venueId": "egitim",
       "organiser": "Eğitim Fakültesi",
       "category": "Sergiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b1fa1477f511.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bb6a123d40.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/cocuk-haklarini-savunan-projeler-1796984516"
     },
     {
       "id": "yayli-calgilar-ve-piyano-ana-sanat-dali-ogrencileri-oda-muzigi-konseri-1-1795159534",
-      "title": "\"Yaylı Çalgılar ve Piyano Ana Sanat Dalı Öğrencileri Oda Müziği Konseri 1\"",
+      "title": "\"Yaylı&Piyano Anasanat Dalı Oda Müziği Konseri\"",
       "startAt": "2026-12-29T18:00:00+03:00",
       "endAt": "2026-12-29T19:00:00+03:00",
       "place": "Koral Çalgan Salonu",
       "venueId": "salon-2003",
       "organiser": "Devlet Konservatuvarı",
       "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b00451601c30.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bd257ed281.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/yayli-calgilar-ve-piyano-ana-sanat-dali-ogrencileri-oda-muzigi-konseri-1-1795159534"
     },
     {
@@ -372,19 +300,19 @@
       "venueId": "ogrenci-merkezi",
       "organiser": "Halkbilimi Uygulama ve Araştırma Merkezi",
       "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2b8bc813f5f.jpeg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bb742da25f.jpeg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/ogrenci-turk-halk-muzigi-konseri-1790075082"
     },
     {
       "id": "yayli-calgilar-ve-piyano-ana-sanat-dali-ogrencileri-oda-muzigi-konseri-2-1795159477",
-      "title": "\"Yaylı Çalgılar ve Piyano Ana Sanat Dalı Öğrencileri Oda Müziği Konseri 2\"",
+      "title": "\"Yaylı&Piyano Anasanat Dalı Oda Müziği Konseri\"",
       "startAt": "2026-12-30T18:00:00+03:00",
       "endAt": "2026-12-30T19:30:00+03:00",
       "place": "Koral Çalgan Salonu",
       "venueId": "salon-2003",
       "organiser": "Devlet Konservatuvarı",
       "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ba24ac55b4.jpeg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bd29067996.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/yayli-calgilar-ve-piyano-ana-sanat-dali-ogrencileri-oda-muzigi-konseri-2-1795159477"
     },
     {
@@ -396,7 +324,7 @@
       "venueId": null,
       "organiser": "Dil ve Konuşma Terapisi Kulübü",
       "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28d07786499.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc60e6788f.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/kariyer-gunu-1797837018"
     },
     {
@@ -408,7 +336,7 @@
       "venueId": "ogrenci-merkezi",
       "organiser": "Yaşlılık Çalışmaları Uygulama ve Araştırma Müdürlüğü",
       "category": "Sergiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b053fb980c61.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc89566b69.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/mandala-sergisi-1788959527"
     },
     {
@@ -420,7 +348,7 @@
       "venueId": "ogrenci-merkezi",
       "organiser": "İl Afet ve Acil Durum Müdürlüğü",
       "category": "Eğitim",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b21452de7fae.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc8b939b27.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/engelli-bireylerin-afet-hazirliginda-hibrit-tatbikat-modeli-gorsel-hafizadan-1797320019"
     },
     {
@@ -444,7 +372,7 @@
       "venueId": "ogrenci-merkezi",
       "organiser": "Personel Daire Başkanlığı",
       "category": "Eğitim",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b05347b2810e.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc8e8d2c20.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/tahakkuk-islemleri-egitimi-1795159155"
     },
     {
@@ -456,7 +384,7 @@
       "venueId": "ogrenci-merkezi",
       "organiser": "Yaşlılık Çalışmaları Uygulama ve Araştırma Müdürlüğü",
       "category": "Şenlik",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ba29515a32.jpeg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc90d16531.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/8-tazelenme-soleni-1788958875"
     },
     {
@@ -468,7 +396,7 @@
       "venueId": "ogrenci-merkezi",
       "organiser": "Personel Daire Başkanlığı",
       "category": "Eğitim",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ba27baba6c.jpeg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc9476227b.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/halk-sagligini-olumsuz-etkileyebilecek-bulasici-hastaliklar-ve-korunma-yollari-1792756379"
     },
     {
@@ -480,7 +408,7 @@
       "venueId": "ogrenci-merkezi",
       "organiser": "Açıköğretim Fakültesi",
       "category": "Toplantılar",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0534d32558e.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc99372bde.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/acikogretim-fakultesi-guz-donemi-donem-sonu-sinav-toplantisi-1790343930"
     },
     {
@@ -516,7 +444,7 @@
       "venueId": null,
       "organiser": "Lisansüstü Eğitim Enstitüsü",
       "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bab79c86f5.jpeg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc9dca614c.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/enstitu-paydas-bulusmalari-1795767686"
     },
     {
@@ -528,7 +456,7 @@
       "venueId": null,
       "organiser": "Lisansüstü Eğitim Enstitüsü",
       "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ba2c62bd71.jpeg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bcc1594172.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/editorun-masasindan-hakemin-onune-dergi-seciminden-yapay-zeka-beyanina-yayin-1795767643"
     },
     {
@@ -540,7 +468,7 @@
       "venueId": "ogrenci-merkezi",
       "organiser": "Devlet Konservatuvarı",
       "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ba2da32306.jpeg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bcc4f87b0c.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/anadolu-universitesi-2026-2027-akademik-yili-bahar-donemi-acilis-konseri-1785393949"
     },
     {
@@ -552,7 +480,7 @@
       "venueId": null,
       "organiser": "Lisansüstü Eğitim Enstitüsü",
       "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ba30b0c5da.jpeg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bcc8be9b78.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/istatiksel-analiz-oncesinde-veri-hazirlama-ve-varsayim-kontrolu-sikca-yapilan-1795767483"
     },
     {
@@ -564,7 +492,7 @@
       "venueId": null,
       "organiser": "Lisansüstü Eğitim Enstitüsü",
       "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ba331ee112.jpeg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bce9539a83.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/enstitu-paydas-bulusmalari-1795768791"
     },
     {
@@ -576,7 +504,7 @@
       "venueId": null,
       "organiser": "Lisansüstü Eğitim Enstitüsü",
       "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ba354722b1.jpeg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bcebc093d4.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/icten-disa-inside-out-akademik-yazim-cars-modeli-ile-tersinde-kurgulanan-makale-1795768698"
     },
     {
@@ -588,7 +516,7 @@
       "venueId": "ogrenci-merkezi",
       "organiser": "Kariyer Merkezi",
       "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0441a47f207.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bcee153b37.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/kariyer-zirvesi-1794899383"
     },
     {
@@ -600,7 +528,7 @@
       "venueId": "ogrenci-merkezi",
       "organiser": "İletişim Kulübü",
       "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b04426b1f304.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bcf004661d.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/yeap-streamers4-1792501091"
     },
     {
@@ -612,7 +540,7 @@
       "venueId": "ogrenci-merkezi",
       "organiser": "İletişim Kulübü",
       "category": "Törenler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b04424f1bde6.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bcf34a3e36.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/anadolu-universitesi-iletisim-odulleri-1790259724"
     },
     {
@@ -624,7 +552,7 @@
       "venueId": "ogrenci-merkezi",
       "organiser": "Kariyer Kulübü",
       "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b0442815c570.jpg",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bcf567857e.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/sektor-bulusmalari-1788174195"
     }
   ]
