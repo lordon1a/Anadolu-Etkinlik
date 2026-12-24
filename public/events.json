@@ -1,6 +1,6 @@
 {
   "source": "https://www.anadolu.edu.tr/etkinlikler",
-  "updatedAt": "2026-12-24T17:19:27.067Z",
+  "updatedAt": "2026-12-24T23:01:54.722Z",
   "timezone": "Europe/Istanbul",
   "events": [
     {
@@ -50,18 +50,6 @@
       "category": "Kampanyalar",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b291f9392d0b.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/mobil-sigara-birakma-polikliniklerinin-farkindalik-faaliyetleri-1797857199"
-    },
-    {
-      "id": "yeni-yil-konseri-1785393843",
-      "title": "Anadolu Üniversitesi Senfoni Orkestrası \"Yeni Yıl Konseri\"",
-      "startAt": "2026-12-24T20:00:00+03:00",
-      "endAt": "2026-12-24T22:00:00+03:00",
-      "place": "Öğrenci Merkezi Yunus Emre Salonu",
-      "venueId": "ogrenci-merkezi",
-      "organiser": "Devlet Konservatuvarı Müzik Bölümü",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ccecf6f32d.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/yeni-yil-konseri-1785393843"
     },
     {
       "id": "floortime-egitimi-1794211997",
