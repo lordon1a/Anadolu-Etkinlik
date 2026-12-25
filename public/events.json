@@ -1,6 +1,6 @@
 {
   "source": "https://www.anadolu.edu.tr/etkinlikler",
-  "updatedAt": "2026-12-25T06:19:14.837Z",
+  "updatedAt": "2026-12-25T15:47:50.477Z",
   "timezone": "Europe/Istanbul",
   "events": [
     {
@@ -28,18 +28,6 @@
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/uluslararasi-ogrenci-kulubu-oryantasyon-etkinlikleri-1797836646"
     },
     {
-      "id": "sanal-akademi-kulubu-tanitim-standi-1797836455",
-      "title": "\"Sanal Akademi Kulübü Tanıtım Standı\"",
-      "startAt": "2026-12-21T09:00:00+03:00",
-      "endAt": "2026-12-25T17:00:00+03:00",
-      "place": "KYK ve Bankamatikler önü",
-      "venueId": "kyk-bankamatikler",
-      "organiser": "Sanal Akademi Kulübü",
-      "category": "Tanıtım Aktiviteleri",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b28ce4f6f77c.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/sanal-akademi-kulubu-tanitim-standi-1797836455"
-    },
-    {
       "id": "mobil-sigara-birakma-polikliniklerinin-farkindalik-faaliyetleri-1797857199",
       "title": "\"Mobil Sigara Bırakma Poliklinikleri'nin Farkındalık Faaliyetleri\"",
       "startAt": "2026-12-21T10:00:00+03:00",
@@ -50,30 +38,6 @@
       "category": "Kampanyalar",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b291f9392d0b.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/mobil-sigara-birakma-polikliniklerinin-farkindalik-faaliyetleri-1797857199"
-    },
-    {
-      "id": "floortime-egitimi-1794211997",
-      "title": "\"Floortime Eğitimi\"",
-      "startAt": "2026-12-25T08:30:00+03:00",
-      "endAt": "2026-12-25T17:30:00+03:00",
-      "place": "Bilişim Teknolojileri Meslek Yüksekokulu Konferans Salonu",
-      "venueId": "biltek-myo",
-      "organiser": "DİLKOM",
-      "category": "Eğitim",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc33f828b6.png",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/floortime-egitimi-1794211997"
-    },
-    {
-      "id": "prof-dr-yahya-ozsoy-toplum-hizmetleri-odul-toreni-1792482747",
-      "title": "\"Prof. Dr. Yahya Özsoy Toplum Hizmetleri Ödül Töreni\"",
-      "startAt": "2026-12-25T14:00:00+03:00",
-      "endAt": "2026-12-25T17:00:00+03:00",
-      "place": "Öğrenci Merkezi Nasrettin Hoca Salonu",
-      "venueId": "ogrenci-merkezi",
-      "organiser": "Eğitim Fakültesi",
-      "category": "Törenler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ccbd43db41.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/prof-dr-yahya-ozsoy-toplum-hizmetleri-odul-toreni-1792482747"
     },
     {
       "id": "cagdas-alapinar-gencay-yilbasi-konseri-1795159721",
@@ -160,18 +124,6 @@
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/temel-is-sagligi-ve-guvenligi-egitimi-1796984162"
     },
     {
-      "id": "gitar-sanat-dali-tarik-codri-gitar-resitali-1795159666",
-      "title": "Tarık Çodri \"Gitar Resitali\"",
-      "startAt": "2026-12-28T13:30:00+03:00",
-      "endAt": "2026-12-28T14:30:00+03:00",
-      "place": "Koral Çalgan Salonu",
-      "venueId": "salon-2003",
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ba627b3415.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/gitar-sanat-dali-tarik-codri-gitar-resitali-1795159666"
-    },
-    {
       "id": "gitar-sanat-dali-konseri-1795159886",
       "title": "Gitar Sanat Dalı \"Konseri\"",
       "startAt": "2026-12-28T13:30:00+03:00",
@@ -182,6 +134,18 @@
       "category": "Konser ve Dinletiler",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc5271481d.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/gitar-sanat-dali-konseri-1795159886"
+    },
+    {
+      "id": "gitar-sanat-dali-tarik-codri-gitar-resitali-1795159666",
+      "title": "Tarık Çodri \"Gitar Resitali\"",
+      "startAt": "2026-12-28T13:30:00+03:00",
+      "endAt": "2026-12-28T14:30:00+03:00",
+      "place": "Koral Çalgan Salonu",
+      "venueId": "salon-2003",
+      "organiser": "Devlet Konservatuvarı",
+      "category": "Konser ve Dinletiler",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ba627b3415.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/gitar-sanat-dali-tarik-codri-gitar-resitali-1795159666"
     },
     {
       "id": "doc-dilara-celik-sinifi-yeni-yil-konseri-1798098384",
@@ -292,18 +256,6 @@
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/kariyer-gunu-1797837018"
     },
     {
-      "id": "mandala-sergisi-1788959527",
-      "title": "\"Mandala Sergisi\"",
-      "startAt": "2027-01-04T09:00:00+03:00",
-      "endAt": "2027-01-08T17:00:00+03:00",
-      "place": "Öğrenci Merkezi Fuaye Alanı",
-      "venueId": "ogrenci-merkezi",
-      "organiser": "Yaşlılık Çalışmaları Uygulama ve Araştırma Müdürlüğü",
-      "category": "Sergiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc89566b69.png",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/mandala-sergisi-1788959527"
-    },
-    {
       "id": "engelli-bireylerin-afet-hazirliginda-hibrit-tatbikat-modeli-gorsel-hafizadan-1797320019",
       "title": "\"Engelli Bireylerin Afet Hazırlığında Hibrit Tatbikat Modeli: Görsel Hafızadan Kas Hafızasına\"",
       "startAt": "2027-01-05T09:00:00+03:00",
@@ -314,6 +266,18 @@
       "category": "Eğitim",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc8b939b27.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/engelli-bireylerin-afet-hazirliginda-hibrit-tatbikat-modeli-gorsel-hafizadan-1797320019"
+    },
+    {
+      "id": "mandala-sergisi-1788959527",
+      "title": "\"Mandala Sergisi\"",
+      "startAt": "2027-01-05T14:00:00+03:00",
+      "endAt": "2027-01-05T19:00:00+03:00",
+      "place": "Öğrenci Merkezi Fuaye Alanı",
+      "venueId": "ogrenci-merkezi",
+      "organiser": "Yaşlılık Çalışmaları Uygulama ve Araştırma Müdürlüğü",
+      "category": "Sergiler",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2e2157229b0.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/mandala-sergisi-1788959527"
     },
     {
       "id": "turk-sanat-muzigi-korosu-konseri-1793961731",
@@ -341,14 +305,14 @@
     },
     {
       "id": "8-tazelenme-soleni-1788958875",
-      "title": "\"8. Tazelenme Şöleni\"",
+      "title": "\"VIII. Tazelenme Şöleni\"",
       "startAt": "2027-01-08T20:00:00+03:00",
-      "endAt": "2027-01-08T23:00:00+03:00",
+      "endAt": "2027-01-08T22:00:00+03:00",
       "place": "Öğrenci Merkezi Yunus Emre Salonu",
       "venueId": "ogrenci-merkezi",
       "organiser": "Yaşlılık Çalışmaları Uygulama ve Araştırma Müdürlüğü",
       "category": "Şenlik",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc90d16531.png",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2e4b60d0077.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/8-tazelenme-soleni-1788958875"
     },
     {
