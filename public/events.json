@@ -1,6 +1,6 @@
 {
   "source": "https://www.anadolu.edu.tr/etkinlikler",
-  "updatedAt": "2026-12-25T15:47:50.477Z",
+  "updatedAt": "2026-12-25T21:21:46.694Z",
   "timezone": "Europe/Istanbul",
   "events": [
     {
@@ -38,18 +38,6 @@
       "category": "Kampanyalar",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b291f9392d0b.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/mobil-sigara-birakma-polikliniklerinin-farkindalik-faaliyetleri-1797857199"
-    },
-    {
-      "id": "cagdas-alapinar-gencay-yilbasi-konseri-1795159721",
-      "title": "Çağdaş Alapınar Gençay ''Yılbaşı Konseri''",
-      "startAt": "2026-12-25T19:00:00+03:00",
-      "endAt": "2026-12-25T20:30:00+03:00",
-      "place": "Koral Çalgan Salonu",
-      "venueId": "salon-2003",
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ba31d90631.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/cagdas-alapinar-gencay-yilbasi-konseri-1795159721"
     },
     {
       "id": "3g-world-1795780377",
@@ -124,18 +112,6 @@
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/temel-is-sagligi-ve-guvenligi-egitimi-1796984162"
     },
     {
-      "id": "gitar-sanat-dali-konseri-1795159886",
-      "title": "Gitar Sanat Dalı \"Konseri\"",
-      "startAt": "2026-12-28T13:30:00+03:00",
-      "endAt": "2026-12-28T15:00:00+03:00",
-      "place": "Koral Çalgan Salonu",
-      "venueId": "salon-2003",
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc5271481d.png",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/gitar-sanat-dali-konseri-1795159886"
-    },
-    {
       "id": "gitar-sanat-dali-tarik-codri-gitar-resitali-1795159666",
       "title": "Tarık Çodri \"Gitar Resitali\"",
       "startAt": "2026-12-28T13:30:00+03:00",
@@ -146,6 +122,18 @@
       "category": "Konser ve Dinletiler",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2ba627b3415.jpg",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/gitar-sanat-dali-tarik-codri-gitar-resitali-1795159666"
+    },
+    {
+      "id": "gitar-sanat-dali-konseri-1795159886",
+      "title": "Gitar Sanat Dalı \"Konseri\"",
+      "startAt": "2026-12-28T13:30:00+03:00",
+      "endAt": "2026-12-28T15:00:00+03:00",
+      "place": "Koral Çalgan Salonu",
+      "venueId": "salon-2003",
+      "organiser": "Devlet Konservatuvarı",
+      "category": "Konser ve Dinletiler",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc5271481d.png",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/gitar-sanat-dali-konseri-1795159886"
     },
     {
       "id": "doc-dilara-celik-sinifi-yeni-yil-konseri-1798098384",
@@ -482,6 +470,18 @@
       "category": "Seminerler",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bcf567857e.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/sektor-bulusmalari-1788174195"
+    },
+    {
+      "id": "konser-1785394034",
+      "title": "\"Klasik Müzik Konseri\"",
+      "startAt": "2027-03-25T19:00:00+03:00",
+      "endAt": "2027-03-25T21:00:00+03:00",
+      "place": "Öğrenci Merkezi Yunus Emre Salonu",
+      "venueId": "ogrenci-merkezi",
+      "organiser": "Devlet Konservatuvarı",
+      "category": "Konser ve Dinletiler",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bcf7636d37.png",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/konser-1785394034"
     }
   ]
 }
