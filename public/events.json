@@ -1,6 +1,6 @@
 {
   "source": "https://www.anadolu.edu.tr/etkinlikler",
-  "updatedAt": "2026-12-26T11:03:00.543Z",
+  "updatedAt": "2026-12-26T17:43:05.211Z",
   "timezone": "Europe/Istanbul",
   "events": [
     {
@@ -50,30 +50,6 @@
       "category": "Konferanslar",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc39ba12d4.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/3g-world-1795780377"
-    },
-    {
-      "id": "satranc-turnuvasi-1797837874",
-      "title": "\"Satranç Turnuvası\"",
-      "startAt": "2026-12-26T12:30:00+03:00",
-      "endAt": "2026-12-26T19:30:00+03:00",
-      "place": "Anadolu Üniversitesi Spor Salonu",
-      "venueId": null,
-      "organiser": "Zeka Oyunları Kulübü",
-      "category": "Spor Etkinlikleri",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc3bf1d720.png",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/satranc-turnuvasi-1797837874"
-    },
-    {
-      "id": "piyano-ana-sanat-dali-bolum-konserleri-1-1795159783",
-      "title": "\"Piyano Anasanat Dalı İlköğretim/Lise/Lisans Öğrencileri Bölüm Konserleri-I\"",
-      "startAt": "2026-12-26T17:00:00+03:00",
-      "endAt": "2026-12-26T18:00:00+03:00",
-      "place": "Koral Çalgan Salonu",
-      "venueId": "salon-2003",
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bb4a3b93f0.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/piyano-ana-sanat-dali-bolum-konserleri-1-1795159783"
     },
     {
       "id": "karakaya-egitim-kampi-1794899449",
