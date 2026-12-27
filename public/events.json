@@ -1,6 +1,6 @@
 {
   "source": "https://www.anadolu.edu.tr/etkinlikler",
-  "updatedAt": "2026-12-27T08:57:18.560Z",
+  "updatedAt": "2026-12-27T16:59:32.075Z",
   "timezone": "Europe/Istanbul",
   "events": [
     {
@@ -26,42 +26,6 @@
       "category": "Oryantasyon",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc67d385dc.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/uluslararasi-ogrenci-kulubu-oryantasyon-etkinlikleri-1797836646"
-    },
-    {
-      "id": "mobil-sigara-birakma-polikliniklerinin-farkindalik-faaliyetleri-1797857199",
-      "title": "\"Mobil Sigara Bırakma Poliklinikleri'nin Farkındalık Faaliyetleri\"",
-      "startAt": "2026-12-21T10:00:00+03:00",
-      "endAt": "2026-12-27T15:00:00+03:00",
-      "place": "KYK ve Bankamatikler Önü",
-      "venueId": "kyk-bankamatikler",
-      "organiser": "İlçe Sağlık Müdürlüğü",
-      "category": "Kampanyalar",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b291f9392d0b.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/mobil-sigara-birakma-polikliniklerinin-farkindalik-faaliyetleri-1797857199"
-    },
-    {
-      "id": "3g-world-1795780377",
-      "title": "\"3G WORLD\"",
-      "startAt": "2026-12-26T10:00:00+03:00",
-      "endAt": "2026-12-27T17:00:00+03:00",
-      "place": "Öğrenci Merkezi Yunus Emre Salonu",
-      "venueId": "ogrenci-merkezi",
-      "organiser": "Sanal Akademi Kulübü",
-      "category": "Konferanslar",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc39ba12d4.png",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/3g-world-1795780377"
-    },
-    {
-      "id": "piyano-ana-sanat-dali-bolum-konserleri-2-1795159832",
-      "title": "\"Piyano Anasanat Dalı İlköğretim/Lise/Lisans Öğrencileri Bölüm Konserleri-II\"",
-      "startAt": "2026-12-27T17:00:00+03:00",
-      "endAt": "2026-12-27T18:00:00+03:00",
-      "place": "Koral Çalgan Salonu",
-      "venueId": "salon-2003",
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bb4f8765a6.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/piyano-ana-sanat-dali-bolum-konserleri-2-1795159832"
     },
     {
       "id": "temel-is-sagligi-ve-guvenligi-egitimi-1796984162",
