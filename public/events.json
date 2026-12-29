@@ -1,6 +1,6 @@
 {
   "source": "https://www.anadolu.edu.tr/etkinlikler",
-  "updatedAt": "2026-12-29T03:02:04.034Z",
+  "updatedAt": "2026-12-29T12:43:06.316Z",
   "timezone": "Europe/Istanbul",
   "events": [
     {
@@ -38,18 +38,6 @@
       "category": "Geziler ve Turlar",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc5492b5d0.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/istanbul-gezisi-1795768845"
-    },
-    {
-      "id": "saglik-bilimleri-fakultesi-poster-sunum-etkinligi-1798445190",
-      "title": "\"Sağlık Bilimleri Fakültesi Poster Sunum Etkinliği\"",
-      "startAt": "2026-12-29T11:00:00+03:00",
-      "endAt": "2026-12-29T13:00:00+03:00",
-      "place": "Sağlık Bilimleri Fakültesi",
-      "venueId": null,
-      "organiser": "Sağlık Bilimleri Fakültesi",
-      "category": "Seminerler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b32186f98ff7.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/saglik-bilimleri-fakultesi-poster-sunum-etkinligi-1798445190"
     },
     {
       "id": "cocuk-haklarini-savunan-projeler-1796984516",
