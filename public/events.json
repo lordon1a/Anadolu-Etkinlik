@@ -1,6 +1,6 @@
 {
   "source": "https://www.anadolu.edu.tr/etkinlikler",
-  "updatedAt": "2026-12-29T12:43:06.316Z",
+  "updatedAt": "2026-12-29T21:16:24.792Z",
   "timezone": "Europe/Istanbul",
   "events": [
     {
@@ -26,66 +26,6 @@
       "category": "Oryantasyon",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc67d385dc.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/uluslararasi-ogrenci-kulubu-oryantasyon-etkinlikleri-1797836646"
-    },
-    {
-      "id": "istanbul-gezisi-1795768845",
-      "title": "\"İstanbul Gezisi\"",
-      "startAt": "2026-12-29T00:00:00+03:00",
-      "endAt": "2026-12-29T19:30:00+03:00",
-      "place": "İstanbul",
-      "venueId": null,
-      "organiser": "Fotoğrafçılık Kulübü",
-      "category": "Geziler ve Turlar",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc5492b5d0.png",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/istanbul-gezisi-1795768845"
-    },
-    {
-      "id": "cocuk-haklarini-savunan-projeler-1796984516",
-      "title": "\"Çocuk Haklarını Savunan Projeler\"",
-      "startAt": "2026-12-29T14:00:00+03:00",
-      "endAt": "2026-12-29T16:00:00+03:00",
-      "place": "Eğitim Fakültesi A-Blok Orta Kat",
-      "venueId": "egitim",
-      "organiser": "Eğitim Fakültesi",
-      "category": "Sergiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bb6a123d40.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/cocuk-haklarini-savunan-projeler-1796984516"
-    },
-    {
-      "id": "semih-tercan-and-serla-balkarli-viyola-and-piyano-resitali-1798093646",
-      "title": "Semih Tercan & Serla Balkarlı \"Viyola & Piyano Resitali\"",
-      "startAt": "2026-12-29T17:00:00+03:00",
-      "endAt": "2026-12-29T18:00:00+03:00",
-      "place": "Ulvi Cemal Erkin Oda Müziği Salonu",
-      "venueId": null,
-      "organiser": "Devlet Konservatuvarı Müzik Bölümü",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2cb6afb20a1.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/semih-tercan-and-serla-balkarli-viyola-and-piyano-resitali-1798093646"
-    },
-    {
-      "id": "yayli-calgilar-ve-piyano-ana-sanat-dali-ogrencileri-oda-muzigi-konseri-1-1795159534",
-      "title": "\"Yaylı&Piyano Anasanat Dalı Oda Müziği Konseri\"",
-      "startAt": "2026-12-29T18:00:00+03:00",
-      "endAt": "2026-12-29T19:00:00+03:00",
-      "place": "Koral Çalgan Salonu",
-      "venueId": "salon-2003",
-      "organiser": "Devlet Konservatuvarı",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bd257ed281.jpg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/yayli-calgilar-ve-piyano-ana-sanat-dali-ogrencileri-oda-muzigi-konseri-1-1795159534"
-    },
-    {
-      "id": "ogrenci-turk-halk-muzigi-konseri-1790075082",
-      "title": "\"Anadolu'nun Türküsü Yeni Yıl Konseri\"",
-      "startAt": "2026-12-29T20:00:00+03:00",
-      "endAt": "2026-12-29T22:00:00+03:00",
-      "place": "Öğrenci Merkezi Yunus Emre Salonu",
-      "venueId": "ogrenci-merkezi",
-      "organiser": "Halkbilimi Uygulama ve Araştırma Merkezi",
-      "category": "Konser ve Dinletiler",
-      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bb742da25f.jpeg",
-      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/ogrenci-turk-halk-muzigi-konseri-1790075082"
     },
     {
       "id": "yayli-calgilar-ve-piyano-ana-sanat-dali-ogrencileri-oda-muzigi-konseri-2-1795159477",
@@ -302,6 +242,18 @@
       "category": "Seminerler",
       "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b2bc9dca614c.png",
       "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/enstitu-paydas-bulusmalari-1795767686"
+    },
+    {
+      "id": "akademik-dergi-ekosistemini-anlamak-genc-arastirmacilar-icin-yol-haritasi-1798552453",
+      "title": "\"Akademik Dergi Ekosistemini Anlamak: Genç Araştırmacılar için Yol Haritası\"",
+      "startAt": "2027-01-27T13:00:00+03:00",
+      "endAt": "2027-01-27T15:00:00+03:00",
+      "place": "Çevrimiçi",
+      "venueId": null,
+      "organiser": "Lisansüstü Eğitim Enstitüsü",
+      "category": "Seminerler",
+      "posterUrl": "https://www.anadolu.edu.tr/uploads/anadolu/images/etkinlik/6b33bb6527a87.jpg",
+      "sourceUrl": "https://www.anadolu.edu.tr/etkinlikler/akademik-dergi-ekosistemini-anlamak-genc-arastirmacilar-icin-yol-haritasi-1798552453"
     },
     {
       "id": "editorun-masasindan-hakemin-onune-dergi-seciminden-yapay-zeka-beyanina-yayin-1795767643",
